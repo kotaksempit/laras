@@ -8,17 +8,20 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -41,6 +44,7 @@ import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -204,8 +208,8 @@ private fun ColumnScope.TideToday(port: Port, h24: Boolean, feet: Boolean) {
         turns.forEach { t ->
             Column(Modifier.width(150.dp)) {
                 Hint(if (t.high) "high" else "low")
-                Text(turnTime(t, zone, h24), fontSize = 34.sp, fontWeight = FontWeight.Light)
-                Hint(turnDetail(t, now, zone, h24, feet))
+                Text(withHalf(turnTime(t, zone, h24), halfOfDay(t.at, zone, h24)), fontSize = 34.sp, fontWeight = FontWeight.Light)
+                Hint(turnDetail(t, now, zone, feet))
             }
         }
     }
@@ -256,27 +260,38 @@ private fun SunAndMoon(port: Port, now: Instant, zone: ZoneId, h24: Boolean) {
     val today = now.atZone(zone).toLocalDate()
     val sun = remember(port, today) { sunTimes(port.lat, port.lon, today, zone) }
     val age = remember(now) { moonAge(now) }
-    Row(Modifier.fillMaxWidth()) {
-        listOf("sunrise" to sun?.rise, "sunset" to sun?.set).forEachIndexed { i, (label, at) ->
-            Column(Modifier.width(150.dp)) {
-                Hint(label)
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Sun(setting = i == 1, Modifier.size(26.dp))
-                    Spacer(Modifier.width(8.dp))
-                    Text(at?.let { clockTime(it, zone, h24) } ?: "–", fontSize = 34.sp, fontWeight = FontWeight.Light)
-                }
-                if (at != null && !h24) Hint(halfOfDay(at, zone))
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val wide = maxWidth >= SKY_WIDTH * 3
+        val sunWidth = if (wide) SKY_WIDTH else maxWidth * 0.3f // the moon's phase has the longest name
+        Row {
+            listOf("sunrise" to sun?.rise, "sunset" to sun?.set).forEachIndexed { i, (label, at) ->
+                val time = withHalf(at?.let { clockTime(it, zone, h24) } ?: "–", at?.let { halfOfDay(it, zone, h24) }.orEmpty())
+                InTheSky(label, time, wide, Modifier.width(sunWidth)) { Sun(setting = i == 1, it) }
             }
+            InTheSky(moonPhase(age).title, withHalf(String.format(Locale.ROOT, "%.1f", age), "days old"), wide, Modifier.weight(1f)) { Moon(age, it) }
         }
-        Column {
-            Hint(moonPhase(age).title)
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Moon(age, Modifier.size(26.dp))
-                Spacer(Modifier.width(8.dp))
-                Text(String.format(Locale.ROOT, "%.1f", age), fontSize = 34.sp, fontWeight = FontWeight.Light)
-            }
-            Hint("days old")
+    }
+}
+
+private val SKY_WIDTH = 150.dp // as the high and low water above
+
+/** Its [picture] beside the number if the page is [wide], else above it: a phone has no room for three of them. */
+@Composable
+private fun InTheSky(label: String, number: AnnotatedString, wide: Boolean, modifier: Modifier, picture: @Composable (Modifier) -> Unit) = Column(modifier) {
+    Hint(label)
+    if (wide) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            picture(Modifier.size(26.dp))
+            Spacer(Modifier.width(8.dp))
+            Text(number, fontSize = 34.sp, fontWeight = FontWeight.Light)
         }
+    } else {
+        Spacer(Modifier.height(6.dp))
+        picture(Modifier.size(26.dp))
+        Text(
+            number, Modifier.padding(end = 8.dp), fontWeight = FontWeight.Light, maxLines = 1, softWrap = false,
+            autoSize = TextAutoSize.StepBased(minFontSize = 20.sp, maxFontSize = 34.sp, stepSize = 1.sp), // large text on a narrow phone
+        )
     }
 }
 

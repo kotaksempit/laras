@@ -265,8 +265,8 @@ fun alarmTime(hour: Int, minute: Int, h24: Boolean): Pair<String, String> =
 /** `07:21`, or `7:21` without [h24], to the nearest minute. */
 fun clockTime(at: Instant, zone: ZoneId, h24: Boolean): String = at.toMinute(zone).clock(h24)
 
-/** `am` or `pm`, for below a [clockTime]. */
-fun halfOfDay(at: Instant, zone: ZoneId): String = at.toMinute(zone).half()
+/** `am` or `pm`, for after a [clockTime]; nothing with [h24]. */
+fun halfOfDay(at: Instant, zone: ZoneId, h24: Boolean): String = if (h24) "" else at.toMinute(zone).half()
 
 /** `05:40`, in the port's own [zone]. */
 fun turnTime(t: Turn, zone: ZoneId, h24: Boolean): String = clockTime(t.at, zone, h24)
@@ -275,15 +275,15 @@ fun turnTime(t: Turn, zone: ZoneId, h24: Boolean): String = clockTime(t.at, zone
 private fun tideText(cm: Double, feet: Boolean) =
     if (feet) String.format(Locale.ROOT, "%.1f ft", (cm * 10 / CM_PER_FOOT).roundToInt() / 10.0) else "${cm.roundToInt()} cm"
 
-/** `497 cm · tomorrow`, after `am` or `pm` without [h24]. */
-fun turnDetail(t: Turn, now: Instant, zone: ZoneId, h24: Boolean, feet: Boolean): String {
+/** `497 cm · tomorrow`. */
+fun turnDetail(t: Turn, now: Instant, zone: ZoneId, feet: Boolean): String {
     val local = t.at.toMinute(zone)
     val day = when (val days = ChronoUnit.DAYS.between(now.atZone(zone).toLocalDate(), local.toLocalDate())) {
         0L -> ""
         1L -> " · tomorrow"
         else -> " · in $days days"
     }
-    return "${if (h24) "" else "${local.half()} · "}${tideText(t.heightCm, feet)}$day"
+    return "${tideText(t.heightCm, feet)}$day"
 }
 
 /** Says so if the port's clocks differ from the phone's. */

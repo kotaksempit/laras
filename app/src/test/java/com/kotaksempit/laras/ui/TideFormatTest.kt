@@ -74,25 +74,24 @@ class TideFormatTest {
     }
 
     @Test fun turnDetails() {
-        assertEquals("123 cm", turnDetail(night, now, kl, h24 = true, feet = false))
-        assertEquals("497 cm · tomorrow", turnDetail(morning, now, kl, h24 = true, feet = false))
-        assertEquals("0 cm", turnDetail(Turn(false, night.at, -0.3), now, kl, h24 = true, feet = false))
-        assertEquals("pm · 123 cm", turnDetail(night, now, kl, h24 = false, feet = false))
-        assertEquals("am · 497 cm · tomorrow", turnDetail(morning, now, kl, h24 = false, feet = false))
+        assertEquals("123 cm", turnDetail(night, now, kl, feet = false))
+        assertEquals("497 cm · tomorrow", turnDetail(morning, now, kl, feet = false))
+        assertEquals("0 cm", turnDetail(Turn(false, night.at, -0.3), now, kl, feet = false))
     }
 
     @Test fun clockTimes() {
         val sunrise = Instant.parse("2026-12-23T23:20:40Z")
         assertEquals("07:21", clockTime(sunrise, kl, h24 = true))
         assertEquals("7:21", clockTime(sunrise, kl, h24 = false))
-        assertEquals("am", halfOfDay(sunrise, kl))
+        assertEquals("am", halfOfDay(sunrise, kl, h24 = false))
+        assertEquals("", halfOfDay(sunrise, kl, h24 = true))
         val noon = Instant.parse("2026-12-24T03:59:40Z") // rounds up to 12:00
         assertEquals("12:00", clockTime(noon, kl, h24 = false))
-        assertEquals("pm", halfOfDay(noon, kl))
+        assertEquals("pm", halfOfDay(noon, kl, h24 = false))
         val midnight = Instant.parse("2026-12-23T16:05:00Z")
         assertEquals("00:05", clockTime(midnight, kl, h24 = true))
         assertEquals("12:05", clockTime(midnight, kl, h24 = false))
-        assertEquals("am", halfOfDay(midnight, kl))
+        assertEquals("am", halfOfDay(midnight, kl, h24 = false))
     }
 
     @Test fun portTime() {
@@ -130,10 +129,10 @@ class TideFormatTest {
     }
 
     @Test fun tideInFeet() {
-        assertEquals("4.0 ft", turnDetail(night, now, kl, h24 = true, feet = true)) // 123 cm
-        assertEquals("16.3 ft · tomorrow", turnDetail(morning, now, kl, h24 = true, feet = true))
-        assertEquals("0.0 ft", turnDetail(Turn(false, night.at, -0.3), now, kl, h24 = true, feet = true))
-        assertEquals("-0.5 ft", turnDetail(Turn(false, night.at, -15.0), now, kl, h24 = true, feet = true))
+        assertEquals("4.0 ft", turnDetail(night, now, kl, feet = true)) // 123 cm
+        assertEquals("16.3 ft · tomorrow", turnDetail(morning, now, kl, feet = true))
+        assertEquals("0.0 ft", turnDetail(Turn(false, night.at, -0.3), now, kl, feet = true))
+        assertEquals("-0.5 ft", turnDetail(Turn(false, night.at, -15.0), now, kl, feet = true))
     }
 
     @Test fun distancesInMiles() = assertEquals(listOf("under 1 mi", "24 mi"), listOf(1.5, 38.2).map { distanceText(it, miles = true) })
