@@ -1,0 +1,600 @@
+City No,TimeZone,DST Diff,DST Rule,OS Ｔime Zone,City Name,IATA code
+30000,0,1,0,Africa/Abidjan,ABIDJAN,ABJ
+30001,0,1,0,Africa/Accra,ACCRA,ACC
+30002,3,1,0,Africa/Addis_Ababa,ADDIS ABABA,ADD
+30003,1,1,0,Africa/Algiers,ALGIERS,ALG
+30004,3,1,0,Africa/Asmara,ASMARA,ASM
+30005,3,1,0,Africa/Asmera,ASMERA,ASM
+30006,0,1,0,Africa/Bamako,BAMAKO,BKO
+30007,1,1,0,Africa/Bangui,BANGUI,BGF
+30008,0,1,0,Africa/Banjul,BANJUL,BJL
+30009,0,1,0,Africa/Bissau,BISSAU,OXB
+30010,2,1,0,Africa/Blantyre,BLANTYRE,BLZ
+30011,1,1,0,Africa/Brazzaville,BRAZZAVILLE,BZV
+30012,2,1,0,Africa/Bujumbura,BUJUMBURA,BJM
+30013,2,1,22,Africa/Cairo,CAIRO,CAI
+30014,0,1,15,Africa/Casablanca,CASABLANCA,CMN
+30015,1,1,2,Africa/Ceuta,CEUTA,×
+30016,0,1,0,Africa/Conakry,CONAKRY,CKY
+30017,0,1,0,Africa/Dakar,DAKAR,DKR
+30018,3,1,0,Africa/Dar_es_Salaam,DAR ES SALAAM,DAR
+30019,3,1,0,Africa/Djibouti,DJIBOUTI,JIB
+30020,1,1,0,Africa/Douala,DOUALA,DLA
+30021,0,1,15,Africa/El_Aaiun,EL AAIUN,×
+30022,0,1,0,Africa/Freetown,FREETOWN,FNA
+30023,2,1,0,Africa/Gaborone,GABORONE,GBE
+30024,2,1,0,Africa/Harare,HARARE,HRE
+30025,2,1,0,Africa/Johannesburg,JOHANNESBURG,JNB
+30026,3,1,0,Africa/Juba,JUBA,JUB
+30027,3,1,0,Africa/Kampala,KAMPALA,×
+30028,2,1,0,Africa/Khartoum,KHARTOUM,KRT
+30029,2,1,0,Africa/Kigali,KIGALI,KGL
+30030,1,1,0,Africa/Kinshasa,KINSHASA,FIH
+30031,1,1,0,Africa/Lagos,LAGOS,LOS
+30032,1,1,0,Africa/Libreville,LIBREVILLE,LBV
+30033,0,1,0,Africa/Lome,LOME,LFW
+30034,1,1,0,Africa/Luanda,LUANDA,LAD
+30035,2,1,0,Africa/Lubumbashi,LUBUMBASHI,FBM
+30036,2,1,0,Africa/Lusaka,LUSAKA,LUN
+30037,1,1,0,Africa/Malabo,MALABO,SSG
+30038,2,1,0,Africa/Maputo,MAPUTO,MPM
+30039,2,1,0,Africa/Maseru,MASERU,MSU
+30040,2,1,0,Africa/Mbabane,MBABANE,×
+30041,3,1,0,Africa/Mogadishu,MOGADISHU,MGQ
+30042,0,1,0,Africa/Monrovia,MONROVIA,MLW
+30043,3,1,0,Africa/Nairobi,NAIROBI,NBO
+30044,1,1,0,Africa/Ndjamena,NDJAMENA,NDJ
+30045,1,1,0,Africa/Niamey,NIAMEY,NIM
+30046,0,1,0,Africa/Nouakchott,NOUAKCHOTT,NKC
+30047,0,1,0,Africa/Ouagadougou,OUAGADOUGOU,OUA
+30048,1,1,0,Africa/Porto-Novo,PORTO-NOVO,×
+30049,0,1,0,Africa/Sao_Tome,SAO TOME,TMS
+30050,0,1,0,Africa/Timbuktu,TIMBUKTU,TOM
+30051,2,1,0,Africa/Tripoli,TRIPOLI,KYE
+30052,1,1,0,Africa/Tunis,TUNIS,TUN
+30053,2,1,0,Africa/Windhoek,WINDHOEK,WDH
+30054,-10,1,1,America/Adak,ADAK,ADK
+30055,-9,1,1,America/Anchorage,ANCHORAGE,ANC
+30056,-4,1,0,America/Anguilla,ANGUILLA,AXA
+30057,-4,1,0,America/Antigua,ANTIGUA,ANU
+30058,-3,1,0,America/Araguaina,ARAGUAINA,AUX
+30059,-3,1,0,America/Argentina/Buenos_Aires,BUENOS AIRES,BUE
+30060,-3,1,0,America/Argentina/Catamarca,CATAMARCA,CTC
+30061,-3,1,0,America/Argentina/ComodRivadavia,COMODRIVADAVIA,×
+30062,-3,1,0,America/Argentina/Cordoba,CORDOBA,COR
+30063,-3,1,0,America/Argentina/Jujuy,JUJUY,JUJ
+30064,-3,1,0,America/Argentina/La_Rioja,LA RIOJA,IRJ
+30065,-3,1,0,America/Argentina/Mendoza,MENDOZA,MDZ
+30066,-3,1,0,America/Argentina/Rio_Gallegos,RIO GALLEGOS,RGL
+30067,-3,1,0,America/Argentina/Salta,SALTA,SLA
+30068,-3,1,0,America/Argentina/San_Juan,SAN JUAN,SJU
+30069,-3,1,0,America/Argentina/San_Luis,SAN LUIS,LUQ
+30070,-3,1,0,America/Argentina/Tucuman,TUCUMAN,TUC
+30071,-3,1,0,America/Argentina/Ushuaia,USHUAIA,USH
+30072,-4,1,0,America/Aruba,ARUBA,AUA
+30073,-3,0,0,America/Asuncion,ASUNCION,ASU
+30074,-5,1,0,America/Atikokan,ATIKOKAN,YIB
+30075,-10,1,1,America/Atka,ATKA,AKB
+30076,-3,1,0,America/Bahia,BAHIA,×
+30077,-6,1,0,America/Bahia_Banderas,BAHIA BANDERAS,×
+30078,-4,1,0,America/Barbados,BARBADOS,×
+30079,-3,1,0,America/Belem,BELEM,BEL
+30080,-6,1,0,America/Belize,BELIZE,BZE
+30081,-4,1,0,America/Blanc-Sablon,BLANC-SABLON,YBX
+30082,-4,1,0,America/Boa_Vista,BOA VISTA,BVB
+30083,-5,1,0,America/Bogota,BOGOTA,BOG
+30084,-7,1,1,America/Boise,BOISE,BOI
+30085,-3,1,0,America/Buenos_Aires,BUENOS AIRES,BUE
+30086,-7,1,1,America/Cambridge_Bay,CAMBRIDGE BAY,YCB
+30087,-4,1,0,America/Campo_Grande,CAMPO GRANDE,CGR
+30088,-5,1,0,America/Cancun,CANCUN,CUN
+30089,-4,1,0,America/Caracas,CARACAS,CCS
+30090,-3,1,0,America/Catamarca,CATAMARCA,CTC
+30091,-3,1,0,America/Cayenne,CAYENNE,CAY
+30092,-5,1,0,America/Cayman,CAYMAN,CYB
+30093,-6,1,1,America/Chicago,CHICAGO,CHI
+30094,-6,1,0,America/Chihuahua,CHIHUAHUA,CUU
+30095,-5,1,0,America/Coral_Harbour,CORAL HARBOUR,YZS
+30096,-3,1,0,America/Cordoba,CORDOBA,COR
+30097,-6,1,0,America/Costa_Rica,COSTA RICA,×
+30098,-7,1,0,America/Creston,CRESTON,×
+30099,-4,1,0,America/Cuiaba,CUIABA,CGB
+30100,-4,1,0,America/Curacao,CURACAO,CUR
+30101,0,1,0,America/Danmarkshavn,DANMARKSHAVN,×
+30102,-8,1,1,America/Dawson,DAWSON,YDA
+30103,-7,1,0,America/Dawson_Creek,DAWSON CREEK,YDQ
+30104,-7,1,1,America/Denver,DENVER,DEN
+30105,-5,1,1,America/Detroit,DETROIT,DTT
+30106,-4,1,0,America/Dominica,DOMINICA,DOM
+30107,-6,1,0,America/Edmonton,EDMONTON,YEA
+30108,-5,1,0,America/Eirunepe,EIRUNEPE,ERN
+30109,-6,1,0,America/El_Salvador,EL SALVADOR,ESR
+30110,-8,1,1,America/Ensenada,ENSENADA,ESE
+30111,-5,1,1,America/Fort_Wayne,FORT WAYNE,FWA
+30112,-3,1,0,America/Fortaleza,FORTALEZA,FOR
+30113,-4,1,1,America/Glace_Bay,GLACE BAY,×
+30114,-2,1,31,America/Godthab,GODTHAB,×
+30115,-4,1,1,America/Goose_Bay,GOOSE BAY,YYR
+30116,-5,1,1,America/Grand_Turk,GRAND TURK,GDT
+30117,-4,1,0,America/Grenada,GRENADA,GND
+30118,-4,1,0,America/Guadeloupe,GUADELOUPE,×
+30119,-6,1,0,America/Guatemala,GUATEMALA,GUA
+30120,-5,1,0,America/Guayaquil,GUAYAQUIL,GYE
+30121,-4,1,0,America/Guyana,GUYANA,×
+30122,-4,1,1,America/Halifax,HALIFAX,YHZ
+30123,-5,1,21,America/Havana,HAVANA,HAV
+30124,-7,1,0,America/Hermosillo,HERMOSILLO,HMO
+30125,-5,1,1,America/Indiana/Indianapolis,INDIANAPOLIS,IND
+30126,-6,1,1,America/Indiana/Knox,KNOX,×
+30127,-5,1,1,America/Indiana/Marengo,MARENGO,×
+30128,-5,1,1,America/Indiana/Petersburg,PETERSBURG,PSG
+30129,-6,1,1,America/Indiana/Tell_City,TELL CITY,×
+30130,-5,1,1,America/Indiana/Vevay,VEVAY,×
+30131,-5,1,1,America/Indiana/Vincennes,VINCENNES,×
+30132,-5,1,1,America/Indiana/Winamac,WINAMAC,×
+30133,-5,1,1,America/Indianapolis,INDIANAPOLIS,IND
+30134,-7,1,1,America/Inuvik,INUVIK,YEV
+30135,-5,1,1,America/Iqaluit,IQALUIT,YFB
+30136,-5,1,0,America/Jamaica,JAMAICA,×
+30137,-3,1,0,America/Jujuy,JUJUY,JUJ
+30138,-9,1,1,America/Juneau,JUNEAU,JNU
+30139,-5,1,1,America/Kentucky/Louisville,LOUISVILLE,SDF
+30140,-5,1,1,America/Kentucky/Monticello,MONTICELLO,MSV
+30141,-6,1,1,America/Knox_IN,KNOX IN,×
+30142,-4,1,0,America/Kralendijk,KRALENDIJK,×
+30143,-4,1,0,America/La_Paz,LA PAZ,LPB
+30144,-5,1,0,America/Lima,LIMA,LIM
+30145,-8,1,1,America/Los_Angeles,LOS ANGELES,LAX
+30146,-5,1,1,America/Louisville,LOUISVILLE,SDF
+30147,-4,1,0,America/Lower_Princes,LOWER PRINCES,×
+30148,-3,1,0,America/Maceio,MACEIO,MCZ
+30149,-6,1,0,America/Managua,MANAGUA,MGA
+30150,-4,1,0,America/Manaus,MANAUS,MAO
+30151,-4,1,0,America/Marigot,MARIGOT,×
+30152,-4,1,0,America/Martinique,MARTINIQUE,×
+30153,-6,1,1,America/Matamoros,MATAMOROS,MAM
+30154,-7,1,0,America/Mazatlan,MAZATLAN,MZT
+30155,-3,1,0,America/Mendoza,MENDOZA,MDZ
+30156,-6,1,1,America/Menominee,MENOMINEE,MNM
+30157,-6,1,0,America/Merida,MERIDA,MID
+30158,-9,1,1,America/Metlakatla,METLAKATLA,MTM
+30159,-6,1,0,America/Mexico_City,MEXICO CITY,MEX
+30160,-3,1,1,America/Miquelon,MIQUELON,MQC
+30161,-4,1,1,America/Moncton,MONCTON,YQM
+30162,-6,1,0,America/Monterrey,MONTERREY,MTY
+30163,-3,1,0,America/Montevideo,MONTEVIDEO,MVD
+30164,-5,1,1,America/Montreal,MONTREAL,YMQ
+30165,-4,1,0,America/Montserrat,MONTSERRAT,MNI
+30166,-5,1,1,America/Nassau,NASSAU,NAS
+30167,-5,1,1,America/New_York,NEW YORK,NYC
+30168,-5,1,1,America/Nipigon,NIPIGON,×
+30169,-9,1,1,America/Nome,NOME,OME
+30170,-2,1,0,America/Noronha,NORONHA,FEN
+30171,-6,1,1,America/North_Dakota/Beulah,BEULAH,×
+30172,-6,1,1,America/North_Dakota/Center,CENTER,×
+30173,-6,1,1,America/North_Dakota/New_Salem,NEW SALEM,×
+30174,-6,1,0,America/Ojinaga,OJINAGA,×
+30175,-5,1,0,America/Panama,PANAMA,PTY
+30176,-5,1,1,America/Pangnirtung,PANGNIRTUNG,YXP
+30177,-3,1,0,America/Paramaribo,PARAMARIBO,PBM
+30178,-7,1,0,America/Phoenix,PHOENIX,PHX
+30179,-5,1,1,America/Port-au-Prince,PORT-AU-PRINCE,PAP
+30180,-4,1,0,America/Port_of_Spain,PORT OF SPAIN,POS
+30181,-5,1,0,America/Porto_Acre,PORTO ACRE,×
+30182,-4,1,0,America/Porto_Velho,PORTO VELHO,PVH
+30183,-4,1,0,America/Puerto_Rico,PUERTO RICO,×
+30184,-6,1,1,America/Rainy_River,RAINY RIVER,×
+30185,-6,1,1,America/Rankin_Inlet,RANKIN INLET,YRT
+30186,-3,1,0,America/Recife,RECIFE,REC
+30187,-6,1,0,America/Regina,REGINA,YQR
+30188,-6,1,1,America/Resolute,RESOLUTE,YRB
+30189,-5,1,0,America/Rio_Branco,RIO BRANCO,RBR
+30190,-3,1,0,America/Rosario,ROSARIO,ROS
+30191,-8,1,1,America/Santa_Isabel,SANTA ISABEL,×
+30192,-3,1,0,America/Santarem,SANTAREM,STM
+30193,-4,1,27,America/Santiago,SANTIAGO,SCL
+30194,-4,1,0,America/Santo_Domingo,SANTO DOMINGO,SDQ
+30195,-3,1,0,America/Sao_Paulo,SAO PAULO,SAO
+30196,-1,1,2,America/Scoresbysund,SCORESBYSUND,×
+30197,-7,1,1,America/Shiprock,SHIPROCK,×
+30198,-9,1,1,America/Sitka,SITKA,SIT
+30199,-4,1,0,America/St_Barthelemy,ST BARTHELEMY,SBH
+30200,-3.5,1,1,America/St_Johns,ST JOHNS,YYT
+30201,-4,1,0,America/St_Kitts,ST KITTS,SKB
+30202,-4,1,0,America/St_Lucia,ST LUCIA,SLU
+30203,-4,1,0,America/St_Thomas,ST THOMAS,YQS
+30204,-4,1,0,America/St_Vincent,ST VINCENT,SVD
+30205,-6,1,0,America/Swift_Current,SWIFT CURRENT,×
+30206,-6,1,0,America/Tegucigalpa,TEGUCIGALPA,TGU
+30207,-4,1,1,America/Thule,THULE,×
+30208,-5,1,1,America/Thunder_Bay,THUNDER BAY,YQT
+30209,-8,1,1,America/Tijuana,TIJUANA,TIJ
+30210,-5,1,1,America/Toronto,TORONTO,YTO
+30211,-4,1,0,America/Tortola,TORTOLA,TOV
+30212,-7,1,0,America/Vancouver,VANCOUVER,YVR
+30213,-4,1,0,America/Virgin,VIRGIN,×
+30214,-8,1,1,America/Whitehorse,WHITEHORSE,YXY
+30215,-6,1,1,America/Winnipeg,WINNIPEG,YWG
+30216,-9,1,1,America/Yakutat,YAKUTAT,YAK
+30217,-7,1,1,America/Yellowknife,YELLOWKNIFE,YZF
+30218,8,1,0,Antarctica/Casey,CASEY,×
+30219,7,1,0,Antarctica/Davis,DAVIS,×
+30220,10,1,0,Antarctica/DumontDUrville,DUMONTDURVILLE,×
+30221,11,1,0,Antarctica/Macquarie,MACQUARIE,×
+30222,5,1,0,Antarctica/Mawson,MAWSON,×
+30223,12,1,5,Antarctica/McMurdo,MCMURDO,×
+30224,-3,1,0,Antarctica/Palmer,PALMER,×
+30225,-3,1,0,Antarctica/Rothera,ROTHERA,×
+30226,12,1,5,Antarctica/South_Pole,SOUTH POLE,×
+30227,3,1,0,Antarctica/Syowa,SYOWA,×
+30228,0,2,2,Antarctica/Troll,TROLL,×
+30229,6,1,0,Antarctica/Vostok,VOSTOK,×
+30230,1,1,2,Arctic/Longyearbyen,LONGYEARBYEN,LYR
+30231,3,1,0,Asia/Aden,ADEN,ADE
+30232,5,1,0,Asia/Almaty,ALMATY,ALA
+30233,3,1,0,Asia/Amman,AMMAN,AMM
+30234,12,1,0,Asia/Anadyr,ANADYR,DYR
+30235,5,1,0,Asia/Aqtau,AQTAU,SCO
+30236,5,1,0,Asia/Aqtobe,AQTOBE,AKX
+30237,5,1,0,Asia/Ashgabat,ASHGABAT,ASB
+30238,5,1,0,Asia/Ashkhabad,ASHKHABAD,×
+30239,3,1,0,Asia/Baghdad,BAGHDAD,BGW
+30240,3,1,0,Asia/Bahrain,BAHRAIN,BAH
+30241,4,1,0,Asia/Baku,BAKU,BAK
+30242,7,1,0,Asia/Bangkok,BANGKOK,BKK
+30243,2,1,12,Asia/Beirut,BEIRUT,BEY
+30244,6,1,0,Asia/Bishkek,BISHKEK,FRU
+30245,8,1,0,Asia/Brunei,BRUNEI,×
+30246,5.5,1,0,Asia/Calcutta,CALCUTTA,CCU
+30247,8,1,0,Asia/Choibalsan,CHOIBALSAN,COQ
+30248,8,1,0,Asia/Chongqing,CHONGQING,CKG
+30249,8,1,0,Asia/Chungking,CHUNGKING,CKG
+30250,5.5,1,0,Asia/Colombo,COLOMBO,CMB
+30251,6,1,0,Asia/Dacca,DACCA,DAC
+30252,3,1,0,Asia/Damascus,DAMASCUS,DAM
+30253,6,1,0,Asia/Dhaka,DHAKA,DAC
+30254,9,1,0,Asia/Dili,DILI,DIL
+30255,4,1,0,Asia/Dubai,DUBAI,DXB
+30256,5,1,0,Asia/Dushanbe,DUSHANBE,DYU
+30257,2,1,29,Asia/Gaza,GAZA,GZA
+30258,8,1,0,Asia/Harbin,HARBIN,HRB
+30259,2,1,29,Asia/Hebron,HEBRON,×
+30260,7,1,0,Asia/Ho_Chi_Minh,HO CHI MINH,SGN
+30261,8,1,0,Asia/Hong_Kong,HONG KONG,HKG
+30262,7,1,0,Asia/Hovd,HOVD,×
+30263,8,1,0,Asia/Irkutsk,IRKUTSK,IKT
+30264,3,1,0,Asia/Istanbul,ISTANBUL,IST
+30265,7,1,0,Asia/Jakarta,JAKARTA,JKT
+30266,9,1,0,Asia/Jayapura,JAYAPURA,DJJ
+30267,2,1,42,Asia/Jerusalem,JERUSALEM,JRS
+30268,4.5,1,0,Asia/Kabul,KABUL,KBL
+30269,12,1,0,Asia/Kamchatka,KAMCHATKA,×
+30270,5,1,0,Asia/Karachi,KARACHI,KHI
+30271,8,1,0,Asia/Kashgar,KASHGAR,×
+30272,5.75,1,0,Asia/Kathmandu,KATHMANDU,KTM
+30273,5.75,1,0,Asia/Katmandu,KATMANDU,KTM
+30274,9,1,0,Asia/Khandyga,KHANDYGA,×
+30275,5.5,1,0,Asia/Kolkata,KOLKATA,CCU
+30276,7,1,0,Asia/Krasnoyarsk,KRASNOYARSK,KJA
+30277,8,1,0,Asia/Kuala_Lumpur,KUALA LUMPUR,KUL
+30278,8,1,0,Asia/Kuching,KUCHING,KCH
+30279,3,1,0,Asia/Kuwait,KUWAIT,KWI
+30280,8,1,0,Asia/Macao,MACAO,MFM
+30281,8,1,0,Asia/Macau,MACAU,MFM
+30282,11,1,0,Asia/Magadan,MAGADAN,GDX
+30283,8,1,0,Asia/Makassar,MAKASSAR,UPG
+30284,8,1,0,Asia/Manila,MANILA,MNL
+30285,4,1,0,Asia/Muscat,MUSCAT,MCT
+30286,2,1,3,Asia/Nicosia,NICOSIA,NIC
+30287,7,1,0,Asia/Novokuznetsk,NOVOKUZNETSK,NOZ
+30288,7,1,0,Asia/Novosibirsk,NOVOSIBIRSK,OVB
+30289,6,1,0,Asia/Omsk,OMSK,OMS
+30290,5,1,0,Asia/Oral,ORAL,URA
+30291,7,1,0,Asia/Phnom_Penh,PHNOM PENH,PNH
+30292,7,1,0,Asia/Pontianak,PONTIANAK,PNK
+30293,9,1,0,Asia/Pyongyang,PYONGYANG,FNJ
+30294,3,1,0,Asia/Qatar,QATAR,×
+30295,5,1,0,Asia/Qyzylorda,QYZYLORDA,KZO
+30296,6.5,1,0,Asia/Rangoon,RANGOON,RGN
+30297,3,1,0,Asia/Riyadh,RIYADH,RUH
+30298,7,1,0,Asia/Saigon,SAIGON,SGN
+30299,11,1,0,Asia/Sakhalin,SAKHALIN,×
+30300,5,1,0,Asia/Samarkand,SAMARKAND,SKD
+30301,9,1,0,Asia/Seoul,SEOUL,SEL
+30302,8,1,0,Asia/Shanghai,SHANGHAI,SHA
+30303,8,1,0,Asia/Singapore,SINGAPORE,SIN
+30304,8,1,0,Asia/Taipei,TAIPEI,TPE
+30305,5,1,0,Asia/Tashkent,TASHKENT,TAS
+30306,4,1,0,Asia/Tbilisi,TBILISI,TBS
+30307,3.5,1,0,Asia/Tehran,TEHRAN,THR
+30308,2,1,42,Asia/Tel_Aviv,TEL AVIV,TLV
+30309,6,1,0,Asia/Thimbu,THIMBU,×
+30310,6,1,0,Asia/Thimphu,THIMPHU,×
+30311,9,1,0,Asia/Tokyo,TOKYO,TYO
+30312,8,1,0,Asia/Ujung_Pandang,UJUNG PANDANG,UPG
+30313,8,1,0,Asia/Ulaanbaatar,ULAANBAATAR,ULN
+30314,8,1,0,Asia/Ulan_Bator,ULAN BATOR,ULN
+30315,8,1,0,Asia/Urumqi,URUMQI,URC
+30316,10,1,0,Asia/Ust-Nera,UST-NERA,×
+30317,7,1,0,Asia/Vientiane,VIENTIANE,VTE
+30318,10,1,0,Asia/Vladivostok,VLADIVOSTOK,VVO
+30319,9,1,0,Asia/Yakutsk,YAKUTSK,YKS
+30320,5,1,0,Asia/Yekaterinburg,YEKATERINBURG,SVX
+30321,4,1,0,Asia/Yerevan,YEREVAN,EVN
+30322,-1,1,2,Atlantic/Azores,AZORES,×
+30323,-4,1,1,Atlantic/Bermuda,BERMUDA,BDA
+30324,0,1,14,Atlantic/Canary,CANARY,×
+30325,-1,1,0,Atlantic/Cape_Verde,CAPE VERDE,×
+30326,0,1,2,Atlantic/Faeroe,FAEROE,FAE
+30327,0,1,2,Atlantic/Faroe,FAROE,FAE
+30328,1,1,2,Atlantic/Jan_Mayen,JAN MAYEN,×
+30329,0,1,2,Atlantic/Madeira,MADEIRA,×
+30330,0,1,0,Atlantic/Reykjavik,REYKJAVIK,REK
+30331,-2,1,0,Atlantic/South_Georgia,SOUTH GEORGIA,×
+30332,0,1,0,Atlantic/St_Helena,ST HELENA,×
+30333,-3,1,0,Atlantic/Stanley,STANLEY,PSY
+30334,10,1,4,Australia/ACT,ACT,×
+30335,9.5,1,4,Australia/Adelaide,ADELAIDE,ADL
+30336,10,1,0,Australia/Brisbane,BRISBANE,BNE
+30337,9.5,1,4,Australia/Broken_Hill,BROKEN HILL,BHQ
+30338,10,1,4,Australia/Canberra,CANBERRA,CBR
+30339,10,1,4,Australia/Currie,CURRIE,×
+30340,9.5,1,0,Australia/Darwin,DARWIN,DRW
+30341,8.75,1,0,Australia/Eucla,EUCLA,EUC
+30342,10,1,4,Australia/Hobart,HOBART,HBA
+30343,10.5,0.5,18,Australia/LHI,LHI,×
+30344,10,1,0,Australia/Lindeman,LINDEMAN,LDC
+30345,10.5,0.5,18,Australia/Lord_Howe,LORD HOWE,LDH
+30346,10,1,4,Australia/Melbourne,MELBOURNE,MEL
+30347,10,1,4,Australia/NSW,NSW,×
+30348,9.5,1,0,Australia/North,NORTH,×
+30349,8,1,0,Australia/Perth,PERTH,PER
+30350,10,1,0,Australia/Queensland,QUEENSLAND,×
+30351,9.5,1,4,Australia/South,SOUTH,×
+30352,10,1,4,Australia/Sydney,SYDNEY,SYD
+30353,10,1,4,Australia/Tasmania,TASMANIA,×
+30354,10,1,4,Australia/Victoria,VICTORIA,×
+30355,8,1,0,Australia/West,WEST,×
+30356,9.5,1,4,Australia/Yancowinna,YANCOWINNA,×
+30357,-5,1,0,Brazil/Acre,ACRE,×
+30358,-2,1,0,Brazil/DeNoronha,DENORONHA,FEN
+30359,-3,1,0,Brazil/East,EAST,×
+30360,-4,1,0,Brazil/West,WEST,×
+30361,1,1,2,CET,CET,×
+30362,-6,1,1,CST6CDT,CST6CDT,×
+30363,-4,1,1,Canada/Atlantic,ATLANTIC,×
+30364,-6,1,1,Canada/Central,CENTRAL,×
+30365,-6,1,0,Canada/East-Saskatchewan,EAST-SASKATCHEWAN,×
+30366,-5,1,1,Canada/Eastern,EASTERN,×
+30367,-7,1,1,Canada/Mountain,MOUNTAIN,×
+30368,-3.5,1,1,Canada/Newfoundland,NEWFOUNDLAND,×
+30369,-8,1,1,Canada/Pacific,PACIFIC,×
+30370,-6,1,0,Canada/Saskatchewan,SASKATCHEWAN,×
+30371,-8,1,0,Canada/Yukon,YUKON,×
+30372,-4,1,27,Chile/Continental,CONTINENTAL,×
+30373,-6,1,28,Chile/EasterIsland,EASTERISLAND,IPC
+30374,-5,1,21,Cuba,CUBA,×
+30375,2,1,0,EET,EET ,×
+30376,-5,1,0,EST,EST ,×
+30377,-5,1,1,EST5EDT,EST5EDT,×
+30378,2,1,22,Egypt,EGYPT,×
+30379,0,1,2,Eire,EIRE,×
+30380,0,0,0,Etc/GMT,GMT,×
+30381,0,1,0,Etc/GMT+0,GMT+0,×
+30382,-1,1,0,Etc/GMT+1,GMT+1,×
+30383,-10,1,0,Etc/GMT+10,GMT+10,×
+30384,-11,1,0,Etc/GMT+11,GMT+11,×
+30385,-12,1,0,Etc/GMT+12,GMT+12,×
+30386,-2,1,0,Etc/GMT+2,GMT+2,×
+30387,-3,1,0,Etc/GMT+3,GMT+3,×
+30388,-4,1,0,Etc/GMT+4,GMT+4,×
+30389,-5,1,0,Etc/GMT+5,GMT+5,×
+30390,-6,1,0,Etc/GMT+6,GMT+6,×
+30391,-7,1,0,Etc/GMT+7,GMT+7,×
+30392,-8,1,0,Etc/GMT+8,GMT+8,×
+30393,-9,1,0,Etc/GMT+9,GMT+9,×
+30394,0,1,0,Etc/GMT-0,GMT-0,×
+30395,1,1,0,Etc/GMT-1,GMT-1,×
+30396,10,1,0,Etc/GMT-10,GMT-10,×
+30397,11,1,0,Etc/GMT-11,GMT-11,×
+30398,12,1,0,Etc/GMT-12,GMT-12,×
+30399,13,1,0,Etc/GMT-13,GMT-13,×
+30400,14,1,0,Etc/GMT-14,GMT-14,×
+30401,2,1,0,Etc/GMT-2,GMT-2,×
+30402,3,1,0,Etc/GMT-3,GMT-3,×
+30403,4,1,0,Etc/GMT-4,GMT-4,×
+30404,5,1,0,Etc/GMT-5,GMT-5,×
+30405,6,1,0,Etc/GMT-6,GMT-6,×
+30406,7,1,0,Etc/GMT-7,GMT-7,×
+30407,8,1,0,Etc/GMT-8,GMT-8,×
+30408,9,1,0,Etc/GMT-9,GMT-9,×
+30409,0,1,0,Etc/GMT0,GMT0,×
+30410,0,0,0,Etc/Greenwich,GREENWICH,×
+30411,0,0,0,Etc/UCT,UCT,×
+30412,0,0,0,Etc/UTC,UTC,UTC
+30413,0,0,0,Etc/Universal,UNIVERSAL,×
+30414,0,0,0,Etc/Zulu,ZULU,×
+30415,1,1,2,Europe/Amsterdam,AMSTERDAM,AMS
+30416,1,1,2,Europe/Andorra,ANDORRA,×
+30417,2,1,2,Europe/Athens,ATHENS,ATH
+30418,0,1,2,Europe/Belfast,BELFAST,BFS
+30419,1,1,2,Europe/Belgrade,BELGRADE,BEG
+30420,1,1,2,Europe/Berlin,BERLIN,BER
+30421,1,1,2,Europe/Bratislava,BRATISLAVA,BTS
+30422,1,1,2,Europe/Brussels,BRUSSELS,BRU
+30423,2,1,2,Europe/Bucharest,BUCHAREST,BUH
+30424,1,1,2,Europe/Budapest,BUDAPEST,BUD
+30425,1,1,2,Europe/Busingen,BUSINGEN,×
+30426,2,1,2,Europe/Chisinau,CHISINAU,RMO
+30427,1,1,2,Europe/Copenhagen,COPENHAGEN,CPH
+30428,0,1,2,Europe/Dublin,DUBLIN,DUB
+30429,1,1,2,Europe/Gibraltar,GIBRALTAR,GIB
+30430,0,1,2,Europe/Guernsey,GUERNSEY,GCI
+30431,2,1,2,Europe/Helsinki,HELSINKI,HEL
+30432,0,1,2,Europe/Isle_of_Man,ISLE OF MAN,IOM
+30433,3,1,0,Europe/Istanbul,ISTANBUL,IST
+30434,0,1,2,Europe/Jersey,JERSEY,JER
+30435,2,1,0,Europe/Kaliningrad,KALININGRAD,KGD
+30436,2,1,2,Europe/Kiev,KYIV,×
+30437,0,1,2,Europe/Lisbon,LISBON,LIS
+30438,1,1,2,Europe/Ljubljana,LJUBLJANA,LJU
+30439,0,1,2,Europe/London,LONDON,LON
+30440,1,1,2,Europe/Luxembourg,LUXEMBOURG,LUX
+30441,1,1,2,Europe/Madrid,MADRID,MAD
+30442,1,1,2,Europe/Malta,MALTA,MLA
+30443,2,1,2,Europe/Mariehamn,MARIEHAMN,MHQ
+30444,3,1,0,Europe/Minsk,MINSK,MSQ
+30445,1,1,2,Europe/Monaco,MONACO,×
+30446,3,1,0,Europe/Moscow,MOSCOW,MOW
+30447,2,1,3,Europe/Nicosia,NICOSIA,NIC
+30448,1,1,2,Europe/Oslo,OSLO,OSL
+30449,1,1,2,Europe/Paris,PARIS,PAR
+30450,1,1,2,Europe/Podgorica,PODGORICA,TGD
+30451,1,1,2,Europe/Prague,PRAGUE,PRG
+30452,2,1,2,Europe/Riga,RIGA,RIX
+30453,1,1,2,Europe/Rome,ROME,ROM
+30454,4,1,0,Europe/Samara,SAMARA,KUF
+30455,1,1,2,Europe/San_Marino,SAN MARINO,×
+30456,1,1,2,Europe/Sarajevo,SARAJEVO,SJJ
+30457,3,1,0,Europe/Simferopol,SIMFEROPOL,SIP
+30458,1,1,2,Europe/Skopje,SKOPJE,SKP
+30459,2,1,2,Europe/Sofia,SOFIA,SOF
+30460,1,1,2,Europe/Stockholm,STOCKHOLM,STO
+30461,2,1,2,Europe/Tallinn,TALLINN,TLL
+30462,1,1,2,Europe/Tirane,TIRANE,TIA
+30463,2,1,2,Europe/Tiraspol,TIRASPOL,×
+30464,2,1,2,Europe/Uzhgorod,UZHGOROD,UDJ
+30465,1,1,2,Europe/Vaduz,VADUZ,×
+30466,1,1,2,Europe/Vatican,VATICAN,×
+30467,1,1,2,Europe/Vienna,VIENNA,VIE
+30468,2,1,2,Europe/Vilnius,VILNIUS,VNO
+30469,3,1,0,Europe/Volgograd,VOLGOGRAD,VOG
+30470,1,1,2,Europe/Warsaw,WARSAW,WAW
+30471,1,1,2,Europe/Zagreb,ZAGREB,ZAG
+30472,2,1,2,Europe/Zaporozhye,ZAPORIZHZHIA,OZH
+30473,1,1,2,Europe/Zurich,ZURICH,ZRH
+30474,0,1,2,GB,GB,×
+30475,0,1,2,GB-Eire,GB-EIRE,×
+30476,0,0,0,GMT,GMT,×
+30477,0,1,0,GMT+0,GMT+0,×
+30478,0,1,0,GMT-0,GMT-0,×
+30479,0,1,0,GMT0,GMT0,×
+30480,0,0,0,Greenwich,GREENWICH,×
+30481,-10,1,0,HST,HST,×
+30482,8,1,0,Hongkong,HONGKONG,HKG
+30483,0,1,0,Iceland,ICELAND,×
+30484,3,1,0,Indian/Antananarivo,ANTANANARIVO,TNR
+30485,6,1,0,Indian/Chagos,CHAGOS,×
+30486,7,1,0,Indian/Christmas,CHRISTMAS,×
+30487,6.5,1,0,Indian/Cocos,COCOS,CCK
+30488,3,1,0,Indian/Comoro,COMORO,×
+30489,5,1,0,Indian/Kerguelen,KERGUELEN,×
+30490,4,1,0,Indian/Mahe,MAHE,SEZ
+30491,5,1,0,Indian/Maldives,MALDIVES,×
+30492,4,1,0,Indian/Mauritius,MAURITIUS,MRU
+30493,3,1,0,Indian/Mayotte,MAYOTTE,×
+30494,4,1,0,Indian/Reunion,REUNION,×
+30495,3.5,1,0,Iran,IRAN,×
+30496,2,1,42,Israel,ISRAEL,×
+30497,-5,1,0,Jamaica,JAMAICA,×
+30498,9,1,0,Japan,JAPAN,×
+30499,12,1,0,Kwajalein,KWAJALEIN,KWA
+30500,2,1,0,Libya,LIBYA,×
+30501,1,1,2,MET,MET,×
+30502,-7,1,1,MST,MST,×
+30503,-7,1,1,MST7MDT,MST7MDT,×
+30504,-8,1,1,Mexico/BajaNorte,BAJANORTE,×
+30505,-7,1,0,Mexico/BajaSur,BAJASUR,×
+30506,-6,1,0,Mexico/General,GENERAL,×
+30507,12,1,5,NZ,NZ,×
+30508,12.75,1,23,NZ-CHAT,NZ-CHAT,CHT
+30509,-7,1,1,Navajo,NAVAJO,×
+30510,8,1,0,PRC,PRC,×
+30511,-8,1,1,PST8PDT,PST8PDT,×
+30512,13,1,0,Pacific/Apia,APIA,APW
+30513,12,1,5,Pacific/Auckland,AUCKLAND,AKL
+30514,12.75,1,23,Pacific/Chatham,CHATHAM,CHT
+30515,10,1,0,Pacific/Chuuk,CHUUK,TKK
+30516,-6,1,28,Pacific/Easter,EASTER,IPC
+30517,11,1,0,Pacific/Efate,EFATE,×
+30518,13,1,0,Pacific/Enderbury,ENDERBURY,×
+30519,13,1,0,Pacific/Fakaofo,FAKAOFO,×
+30520,12,1,0,Pacific/Fiji,FIJI,×
+30521,12,1,0,Pacific/Funafuti,FUNAFUTI,FUN
+30522,-6,1,0,Pacific/Galapagos,GALAPAGOS,GPS
+30523,-9,1,0,Pacific/Gambier,GAMBIER,×
+30524,11,1,0,Pacific/Guadalcanal,GUADALCANAL,×
+30525,10,1,0,Pacific/Guam,GUAM,GUM
+30526,-10,1,0,Pacific/Honolulu,HONOLULU,HNL
+30527,-10,1,0,Pacific/Johnston,JOHNSTON,×
+30528,14,1,0,Pacific/Kiritimati,KIRITIMATI,CXI
+30529,11,1,0,Pacific/Kosrae,KOSRAE,KSA
+30530,12,1,0,Pacific/Kwajalein,KWAJALEIN,KWA
+30531,12,1,0,Pacific/Majuro,MAJURO,MAJ
+30532,-9.5,1,0,Pacific/Marquesas,MARQUESAS,NHV
+30533,-11,1,0,Pacific/Midway,MIDWAY,MDY
+30534,12,1,0,Pacific/Nauru,NAURU,INU
+30535,-11,1,0,Pacific/Niue,NIUE,IUE
+30536,11,1,4,Pacific/Norfolk,NORFOLK,OFK
+30537,11,1,0,Pacific/Noumea,NOUMEA,NOU
+30538,-11,1,0,Pacific/Pago_Pago,PAGO PAGO,PPG
+30539,9,1,0,Pacific/Palau,PALAU,×
+30540,-8,1,0,Pacific/Pitcairn,PITCAIRN,×
+30541,11,1,0,Pacific/Pohnpei,POHNPEI,PNI
+30542,11,1,0,Pacific/Ponape,PONAPE,PNI
+30543,10,1,0,Pacific/Port_Moresby,PORT MORESBY,POM
+30544,-10,1,0,Pacific/Rarotonga,RAROTONGA,RAR
+30545,10,1,0,Pacific/Saipan,SAIPAN,SPN
+30546,13,1,0,Pacific/Samoa,SAMOA,×
+30547,-10,1,0,Pacific/Tahiti,TAHITI,PPT
+30548,12,1,0,Pacific/Tarawa,TARAWA,TRW
+30549,13,1,0,Pacific/Tongatapu,TONGATAPU,TBU
+30550,10,1,0,Pacific/Truk,TRUK,TKK
+30551,12,1,0,Pacific/Wake,WAKE,AWK
+30552,12,1,0,Pacific/Wallis,WALLIS,WLS
+30553,10,1,0,Pacific/Yap,YAP,YAP
+30554,1,1,2,Poland,POLAND,×
+30555,0,1,2,Portugal,PORTUGAL,×
+30556,8,1,0,ROC,ROC,×
+30557,9,1,0,ROK,ROK,×
+30558,8,1,0,Singapore,SINGAPORE,SIN
+30559,3,1,0,Turkey,TURKEY,×
+30560,0,0,0,UCT,UCT,×
+30561,-9,1,1,US/Alaska,ALASKA,×
+30562,-10,1,1,US/Aleutian,ALEUTIAN,×
+30563,-7,1,0,US/Arizona,ARIZONA,×
+30564,-6,1,1,US/Central,CENTRAL,×
+30565,-5,1,1,US/East-Indiana,EAST-INDIANA,×
+30566,-5,1,1,US/Eastern,EASTERN,×
+30567,-10,1,0,US/Hawaii,HAWAII,×
+30568,-6,1,1,US/Indiana-Starke,INDIANA-STARKE,×
+30569,-5,1,1,US/Michigan,MICHIGAN,×
+30570,-7,1,1,US/Mountain,MOUNTAIN,×
+30571,-8,1,1,US/Pacific,PACIFIC,×
+30572,-11,1,0,US/Samoa,SAMOA,×
+30573,0,0,0,UTC,UTC,UTC
+30574,0,0,0,Universal,UNIVERSAL,×
+30575,3,1,0,W-SU,W-SU,×
+30576,0,1,2,WET,WET,×
+30577,0,0,0,Zulu,ZULU,×
+30578,9,1,0,Asia/Chita,CHITA,HTA
+30579,11,1,0,Asia/Srednekolymsk,SREDNEKOLYMSK,×
+30580,11,1,0,Pacific/Bougainville,BOUGAINVILLE,×
+30581,7,1,0,Asia/Hanoi,HANOI,HAN
+30582,-7,1,0,America/Fort_Nelson,FORT NELSON,YYE
+30583,7,1,0,Asia/Barnaul,BARNAUL,BAX
+30584,7,1,0,Asia/Tomsk,TOMSK,TOF
+30585,6.5,1,0,Asia/Yangon,YANGON,RGN
+30586,4,1,0,Europe/Astrakhan,ASTRAKHAN,ASF
+30587,3,1,0,Europe/Kirov,KIROV,KVX
+30588,4,1,0,Europe/Ulyanovsk,ULYANOVSK,ULY
+30589,-3,1,0,America/Punta_Arenas,PUNTA ARENAS,PUQ
+30590,5,1,0,Asia/Atyrau,ATYRAU,GUW
+30591,2,1,3,Asia/Famagusta,FAMAGUSTA,×
+30592,4,1,0,Europe/Saratov,SARATOV,RTW
+30593,-2,1,31,America/Nuuk,NUUK,GOH
+30594,5,1,0,Asia/Qostanay,QOSTANAY,KSN
+30595,13,1,0,Pacific/Kanton,KANTON,×
+30596,2,1,2,Europe/Kyiv,KYIV,×
+30597,-7,1,1,America/Ciudad_Juarez,CIUDAD JUAREZ,CJS
+30598,-3,1,0,America/Coyhaique,COYHAIQUE,GXQ

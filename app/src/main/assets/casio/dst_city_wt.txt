@@ -1,0 +1,316 @@
+City No,TimeZone,DST Diff,DST Rule,都市名,City Name,国名,国旗画像ファイル名,経度,緯度,MAP ｸﾞﾙｰﾋﾟﾝｸﾞ,100都市 GB-B/STB,309都市 GBA-400,TimeZone GB-B/STB ﾌﾟﾘｾｯﾄ,TimeZone GBA-400 ﾌﾟﾘｾｯﾄ,Code GBA-400,DST Flag GB-B/STB,DST Flag GBA-400,IATA Code
+0,0,0,0,(UTC),(UTC),,,,,5,*,*,0,0,UTC,1,1,UTC
+1,0,1,0,Abidjan,ABIDJAN,Cote d'lvoire,flag_cote_d_ivoire.png,-4.02775,5.33632,7,,*,×,×,×,×,×,ABJ
+2,4,1,0,Abu Dhabi,ABU DHABI,United Arab Emirates,flag_united_arab_emirates.png,54.36667,24.46667,5,,*,×,×,×,×,×,AUH
+3,0,1,0,Accra,ACCRA,Ghana,flag_ghana.png,-0.19631,5.55572,7,,*,×,×,×,×,×,ACC
+4,3,1,0,Addis Ababa,ADDIS ABABA,Ethiopia,flag_ethiopia.png,38.7468,9.02274,5,*,*,3,3,ADD,29,28,ADD
+5,9.5,1,4,Adelaide,ADELAIDE,Australia,flag_australia.png,138.59996,-34.92862,3,*,*,9.5,9.5,ADL,53,53,ADL
+6,1,1,0,Algiers,ALGIERS,Algeria,flag_algeria.png,3.05861,36.77639,5,*,*,1,1,ALG,8,8,ALG
+7,5,1,0,Almaty,ALMATY,Kazakhstan,flag_kazakhstan.png,76.91263,43.25506,5,,*,×,×,×,×,×,ALA
+8,9,1,0,Ambon,AMBON,Indonesia,flag_indonesia.png,128.18213,-3.69472,7,,*,×,×,×,×,×,AMQ
+9,3,1,0,Amman,AMMAN,Jordan,flag_jordan.png,35.9325,31.95667,7,,*,×,×,×,×,×,AMM
+10,1,1,2,Amsterdam,AMSTERDAM,Netherlands,flag_netherlands.png,4.89517,52.37022,4,*,*,1,1,AMS,10,10,AMS
+11,12,1,0,Anadyr,ANADYR,Russia,flag_russia.png,177.5,64.73333,3,,*,×,×,×,×,×,DYR
+12,-9,1,1,Anchorage,ANCHORAGE,United States,flag_united_states.png,-149.90028,61.21806,1,*,*,-9,-9,ANC,65,65,ANC
+13,3,1,0,Ankara,ANKARA,Turkey,flag_turkey.png,32.85411,39.92077,7,,*,×,×,×,×,×,ANK
+14,3,1,0,Antananarivo,ANTANANARIVO,Madagascar,flag_madagascar.png,47.53161,-18.91487,7,,*,×,×,×,×,×,TNR
+15,5,1,0,Ashgabat,ASHGABAT,Turkmenistan,flag_turkmenistan.png,58.39154,37.94143,7,,*,×,×,×,×,×,ASB
+16,3,1,0,Asmara,ASMARA,Eritrea,flag_eritrea.png,38.92617,15.33236,7,,*,×,×,×,×,×,ASM
+17,5,1,0,Astana,ASTANA,Kazakhstan,flag_kazakhstan.png,71.43333,51.16667,1,,*,×,×,×,×,×,NQZ
+18,-3,0,0,Asuncion,ASUNCION,Paraguay,flag_paraguay.png,-57.6351,-25.2822,7,,*,×,×,×,×,×,ASU
+19,2,1,2,Athens,ATHENS,Greece,flag_greece.png,23.72931,37.98372,1,*,*,2,2,ATH,22,22,ATH
+20,-5,1,1,Atlanta,ATLANTA,United States,flag_united_states.png,-84.38798,33.749,2,*,*,-5,-5,ATL,81,81,ATL
+21,12,1,5,Auckland,AUCKLAND,New Zealand,flag_new_zealand.png,174.76333,-36.84846,7,,*,×,×,×,×,×,AKL
+22,-6,1,1,Austin,AUSTIN,United States,flag_united_states.png,-97.74306,30.26715,7,,*,×,×,×,×,×,AUS
+23,3,1,0,Baghdad,BAGHDAD,Iraq,flag_iraq.png,44.422,33.325,5,,*,×,×,×,×,×,BGW
+24,4,1,0,Baku,BAKU,Azerbaijan,flag_azerbaijan.png,49.86762,40.43495,7,,*,×,×,×,×,×,BAK
+25,-5,1,1,Baltimore,BALTIMORE,United States,flag_united_states.png,-76.61219,39.29038,8,,*,×,×,×,×,×,BWI
+26,0,1,0,Bamako,BAMAKO,Mali,flag_mali.png,-8,12.65,7,,*,×,×,×,×,×,BKO
+27,5.5,1,0,Bangalore,BANGALORE,India,flag_india.png,77.59456,12.9716,7,,*,×,×,×,×,×,BLR
+28,7,1,0,Bangkok,BANGKOK,Thailand,flag_thailand.png,100.47623,13.72342,1,*,*,7,7,BKK,40,40,BKK
+29,1,1,0,Bangui,BANGUI,Central African Republic,flag_central_african_republic.png,18.55598,4.3617,7,,*,×,×,×,×,×,BGF
+30,1,1,2,Barcelona,BARCELONA,Spain,flag_spain.png,2.1734,41.38506,4,,*,×,×,×,×,×,BCN
+31,1,1,2,Bari,BARI,Italy,flag_italy.png,16.87187,41.11714,7,,*,×,×,×,×,×,BRI
+32,-4,1,0,Basse-Terre,BASSE-TERRE,Guadeloupe,flag_guadeloupe.png,-61.72566,15.99879,7,,*,×,×,×,×,×,BBR
+33,8,1,0,Beijing,BEIJING,China,flag_china.png,116.40753,39.90403,1,*,*,8,8,BJS,47,47,BJS
+34,2,1,12,Beirut,BEIRUT,Lebanon,flag_lebanon.png,35.49548,33.88863,5,,*,×,×,×,×,×,BEY
+35,1,1,2,Belgrade,BELGRADE,Serbia,flag_serbia.png,20.46222,44.82056,7,,*,×,×,×,×,×,BEG
+36,-6,1,0,Belize City,BELIZE CITY,Belize,flag_belize.png,-88.18665,17.49771,4,,*,×,×,×,×,×,BZE
+37,1,1,2,Berlin,BERLIN,Germany,flag_germany.png,13.40495,52.52001,1,*,*,1,1,BER,16,16,BER
+38,1,1,2,Bern,BERN,Switzerland,flag_switzerland.png,7.44461,46.94792,7,,*,×,×,×,×,×,BRN
+39,6,1,0,Bishkek,BISHKEK,Kyegyzstan,flag_kyegyzstan.png,74.58788,42.87002,7,,*,×,×,×,×,×,FRU
+40,0,1,0,Bissau,BISSAU,Guinea Bissau,flag_guinea_bissau.png,-15.6,11.86667,7,,*,×,×,×,×,×,OXB
+41,-5,1,0,Bogota,BOGOTA,Colombia,flag_colombia.png,-74.07583,4.59806,5,*,*,-5,-5,BOG,88,88,BOG
+42,1,1,2,Bologna,BOLOGNA,Italy,flag_italy.png,11.34262,44.49489,5,,*,×,×,×,×,×,BLQ
+43,-5,1,1,Boston,BOSTON,United States,flag_united_states.png,-71.05977,42.35843,5,*,*,-5,-5,BOS,90,90,BOS
+44,-3,1,0,Brasilia,BRASILIA,Brazil,flag_brazil.png,-47.89775,-15.79211,7,,*,×,×,×,×,×,BSB
+45,1,1,2,Bratislava,BRATISLAVA,Slovakia,flag_slovakia.png,17.10714,48.14589,7,,*,×,×,×,×,×,BTS
+46,-4,1,0,Bridgetown,BRIDGETOWN,Barbados,flag_barbados.png,-59.61335,13.09894,7,,*,×,×,×,×,×,BGI
+47,10,1,0,Brisbane,BRISBANE,Australia,flag_australia.png,153.02345,-27.47101,7,,*,×,×,×,×,×,BNE
+48,1,1,2,Brussels,BRUSSELS,Belgium,flag_belgium.png,4.35171,50.85034,5,*,*,1,1,BRU,9,9,BRU
+49,2,1,2,Bucharest,BUCHAREST,Romania,flag_romania.png,26.10389,44.4325,2,,*,×,×,×,×,×,BUH
+50,1,1,2,Budapest,BUDAPEST,Hungary,flag_hungary.png,19.04023,47.49791,5,*,*,1,1,BUD,18,18,BUD
+51,-3,1,0,Buenos Aires,BUENOS AIRES,Argentina,flag_argentina.png,-58.38159,-34.60372,4,*,*,-3,-3,BUE,97,97,BUE
+52,2,1,22,Cairo,CAIRO,Egypt,flag_egypt.png,31.23571,30.04442,4,*,*,2,2,CAI,26,26,CAI
+53,-7,1,1,Calgary,CALGARY,Canada,flag_canada.png,-114.0581,51.04532,5,,*,×,×,×,×,×,YYC
+54,10,1,4,Canberra,CANBERRA,Australia,flag_australia.png,149.12868,-35.282,5,,*,×,×,×,×,×,CBR
+55,2,1,0,Cape Town,CAPE TOWN,South Africa,flag_south_africa.png,18.42406,-33.92487,1,*,*,2,2,CPT,20,20,CPT
+56,-4,1,0,Caracas,CARACAS,Venezuela,flag_venezuela.png,-66.90206,10.49102,2,*,*,-4.5,-4.5,CCS,91,91,CCS
+57,0,1,2,Cardiff,CARDIFF,Wales,flag_wales.png,-3.17909,51.48158,7,,*,×,×,×,×,×,CWL
+58,0,1,15,Casablanca,CASABLANCA,Morocco,flag_morocco.png,-7.58333,33.53333,4,*,*,0,0,CAS,4,4,CMN
+59,1,1,2,Catanzaro,CATANZARO,Italy,flag_italy.png,16.58765,38.90979,7,,*,×,×,×,×,×,×
+60,-3,1,0,Cayenne,CAYENNE,French Guiana,flag_french_guiana.png,-52.3269,4.9227,7,,*,×,×,×,×,×,CAY
+61,-5,1,1,Charlotte,CHARLOTTE,United States,flag_united_states.png,-80.84313,35.22709,7,,*,×,×,×,×,×,CLT
+62,-4,1,0,Charlotte Amalie,CHARLOTTE AMALIE,US Virgin Islands,flag_us_virgin_islands.png,-64.9307,18.3419,9,,*,×,×,×,×,×,×
+63,12.75,1,23,Chatham Islands,CHATHAM ISLANDS,New Zealand,flag_new_zealand.png,-176.55934,-43.95593,4,*,*,12.75,12.75,CHT,60,60,CHT
+64,5,1,0,Chelyabinsk,CHELYABINSK,Russia,flag_russia.png,61.42668,55.17453,3,,*,×,×,×,×,×,CEK
+65,5.5,1,0,Chennai,CHENNAI,India,flag_india.png,80.25082,13.05241,7,,*,×,×,×,×,×,MAA
+66,-6,1,1,Chicago,CHICAGO,United States,flag_united_states.png,-87.6298,41.87811,2,*,*,-6,-6,CHI,80,80,CHI
+67,-6,1,0,Chihuahua,CHIHUAHUA,Mexico,flag_mexico.png,-106.08869,28.63551,7,*,*,-7,-7,CUU,73,73,CUU
+68,2,1,2,Chisinau,CHISINAU,Moldova,flag_moldova.png,28.84155,47.02686,7,,*,×,×,×,×,×,RMO
+69,9,1,0,Chita,CHITA,Russia,flag_russia.png,113.5,52.03333,3,,*,×,×,×,×,×,HTA
+70,-5,1,1,Cleveland,CLEVELAND,United States,flag_united_states.png,-81.69541,41.4995,7,,*,×,×,×,×,×,CLE
+71,5.5,1,0,Colombo,COLOMBO,Sri Lanka,flag_sri_lanka.png,79.86124,6.92708,7,,*,×,×,×,×,×,CMB
+72,-5,1,1,Columbus,COLUMBUS,United States,flag_united_states.png,-82.99879,39.96118,7,,*,×,×,×,×,×,CMH
+73,0,1,0,Conakry,CONAKRY,Guinea,flag_guinea.png,-13.67847,9.53703,7,,*,×,×,×,×,×,CKY
+74,1,1,2,Copenhagen,COPENHAGEN,Denmark,flag_denmark.png,12.56834,55.6761,3,*,*,1,1,CPH,15,15,CPH
+75,0,1,2,Cork,CORK,Ireland,flag_ireland.png,-8.48632,51.89689,7,,*,×,×,×,×,×,ORK
+76,1,1,2,Crotone,CROTONE,Italy,flag_italy.png,17.12711,39.08079,7,,*,×,×,×,×,×,CRV
+77,0,1,0,Dakar,DAKAR,Senegal,flag_senegal.png,-17.36603,14.7645,4,,*,×,×,×,×,×,DKR
+78,-6,1,1,Dallas,DALLAS,United States,flag_united_states.png,-96.80045,32.78014,4,*,*,-6,-6,DFW,77,77,DFW
+79,3,1,0,Damascus,DAMASCUS,Syria,flag_syria.png,36.3064,33.5111,7,,*,×,×,×,×,×,DAM
+80,3,1,0,Dar es Salaam,DAR ES SALAAM,Tanzania,flag_tanzania.png,39.26966,-6.82292,7,,*,×,×,×,×,×,DAR
+81,9.5,1,0,Darwin,DARWIN,Australia,flag_australia.png,130.84178,-12.46283,7,,*,×,×,×,×,×,DRW
+82,5.5,1,0,Delhi,DELHI,India,flag_india.png,77.22496,28.63531,1,*,*,5.5,5.5,DEL,35,35,DEL
+83,8,1,0,Denpasar,DENPASAR,Indonesia,flag_indonesia.png,115.2221,-8.65629,7,,*,×,×,×,×,×,DPS
+84,-7,1,1,Denver,DENVER,United States,flag_united_states.png,-104.98472,39.73757,1,*,*,-7,-7,DEN,74,74,DEN
+85,-5,1,1,Detroit,DETROIT,United States,flag_united_states.png,-83.05674,42.34539,7,,*,×,×,×,×,×,DTT
+86,6,1,0,Dhaka,DHAKA,Bangladesh,flag_bangladesh.png,90.40714,23.70992,1,*,*,6,6,DAC,38,37,DAC
+87,6,1,0,Diego Garcia,DIEGO GARCIA,UK,flag_uk.png,72.42286,-7.3195,7,,*,×,×,×,×,×,×
+88,3,1,0,Djibouti,DJIBOUTI,Djibouti,flag_djibouti.png,43.145,11.588,7,,*,×,×,×,×,×,JIB
+89,3,1,0,Doha,DOHA,Qatar,flag_qatar.png,51.52248,25.28028,5,,*,×,×,×,×,×,DOH
+90,1,1,0,Douala,DOUALA,Cameroon,flag_cameroon.png,9.70637,4.04749,2,,*,×,×,×,×,×,DLA
+91,4,1,0,Dubai,DUBAI,United Arab Emirates,flag_united_arab_emirates.png,55.30749,25.27114,1,*,*,4,4,DXB,32,32,DXB
+92,0,1,2,Dublin,DUBLIN,Ireland,flag_ireland.png,-6.26031,53.34981,5,,*,×,×,×,×,×,DUB
+93,5,1,0,Dushanbe,DUSHANBE,Tajikistan,flag_tajikistan.png,68.78,38.53667,7,,*,×,×,×,×,×,DYU
+94,-6,1,28,Easter Island,EASTER ISLAND,Chile,flag_chile.png,-109.41914,-27.14817,2,,*,×,×,×,×,×,IPC
+95,0,1,2,Edinburgh,EDINBURGH,Scotland,flag_scotland.png,-3.18827,55.95325,5,,*,×,×,×,×,×,EDI
+96,-6,1,0,Edmonton,EDMONTON,Canada,flag_canada.png,-113.49093,53.54439,5,*,*,-7,-7,YEA,71,71,YEA
+97,-7,1,1,El Paso,EL PASO,United States,flag_united_states.png,-106.49681,31.76996,5,,*,×,×,×,×,×,ELP
+98,-2,1,0,Fernando de Noronha,FERNANDO DE NORONHA,Brazil,flag_brazil.png,-32.41202,-3.8466,1,*,*,-2,-2,FEN,100,100,FEN
+99,1,1,2,Florence,FLORENCE,Italy,flag_italy.png,11.248,43.77103,5,,*,×,×,×,×,×,FLR
+100,-4,1,0,Fort-de-France,FORT-DE-FRANCE,Martinique,flag_martinique.png,-61.07256,14.60937,7,,*,×,×,×,×,×,FDF
+101,1,1,2,Frankfurt,FRANKFURT,Germany,flag_germany.png,8.68213,50.11092,4,*,*,1,1,FRA,12,12,FRA
+102,0,1,0,Freetown,FREETOWN,Sierra Leone,flag_sierra_leone.png,-13.16912,8.44183,7,,*,×,×,×,×,×,FNA
+103,2,1,0,Gaborone,GABORONE,Botswana,flag_botswana.png,25.90874,-24.65411,7,,*,×,×,×,×,×,GBE
+104,-6,1,0,Galapagos Islands,GALAPAGOS ISLANDS,Ecuador,flag_ecuador.png,-90.98207,-0.82928,5,,*,×,×,×,×,×,GPS
+105,1,1,2,Geneva,GENEVA,Switzerland,flag_switzerland.png,6.1423,46.19839,6,,*,×,×,×,×,×,GVA
+106,1,1,2,Genoa,GENOA,Italy,flag_italy.png,8.94626,44.40565,7,,*,×,×,×,×,×,GOA
+107,-4,1,0,George Town,GEORGE TOWN,Guyana,flag_guyana.png,-58.15483,6.80461,7,,*,×,×,×,×,×,GEO
+108,-2,1,0,Grytviken,GRYTVIKEN,South Georgia,flag_south_georgia.png,-36.508,-54.2815,7,,*,×,×,×,×,×,×
+109,10,1,0,Guam,GUAM,United States,flag_united_states.png,144.79373,13.4443,1,*,*,10,10,GUM,55,54,GUM
+110,8,1,0,Guangzhou,GUANGZHOU,China,flag_china.png,113.26444,23.12916,5,,*,×,×,×,×,×,CAN
+111,-6,1,0,Guatemala City,GUATEMALA CITY,Guatemala,flag_guatemala.png,-90.53282,14.6248,6,*,*,-6,-6,GUA,79,79,GUA
+112,8,1,0,Haikou,HAIKOU,China,flag_china.png,110.32886,20.03079,4,,*,×,×,×,×,×,HAK
+113,-4,1,1,Halifax,HALIFAX,Canada,flag_canada.png,-63.57501,44.64831,5,*,*,-4,-4,YHZ,95,95,YHZ
+114,1,1,2,Hamburg,HAMBURG,Germany,flag_germany.png,9.99368,53.55108,7,,*,×,×,×,×,×,HAM
+115,7,1,0,Hanoi,HANOI,Vietnam,flag_vietnam.png,105.85,21.03333,4,*,*,7,7,HAN,41,41,HAN
+116,2,1,0,Harare,HARARE,Zimbabwe,flag_zimbabwe.png,31.05396,-17.82922,7,,*,×,×,×,×,×,HRE
+117,-5,1,21,Havana,HAVANA,Cuba,flag_cuba.png,-82.38856,23.1168,2,*,*,-5,-5,HAV,82,82,HAV
+118,2,1,2,Helsinki,HELSINKI,Finland,flag_finland.png,24.94102,60.17332,4,*,*,2,2,HEL,23,23,HEL
+119,-10,1,0,Hilo,HILO,United States,flag_united_states.png,-155.08234,19.71419,5,,*,×,×,×,×,×,ITO
+120,7,1,0,Ho Chi Minh City,HO CHI MINH CITY,Vietnam,flag_vietnam.png,106.62966,10.8231,5,,*,×,×,×,×,×,SGN
+121,10,1,4,Hobart,HOBART,Australia,flag_australia.png,147.32381,-42.8819,7,,*,×,×,×,×,×,HBA
+122,8,1,0,Hong Kong,HONG KONG,Hong Kong,flag_hong_kong.png,114.16938,22.2804,1,*,*,8,8,HKG,45,45,HKG
+123,-10,1,0,Honolulu,HONOLULU,United States,flag_united_states.png,-157.85833,21.30694,1,*,*,-10,-10,HNL,64,64,HNL
+124,-6,1,1,Houston,HOUSTON,United States,flag_united_states.png,-95.36939,29.76019,2,*,*,-6,-6,HOU,78,78,HOU
+125,7,1,0,Hovd,HOVD,Mongolia,flag_mongolia.png,91.64056,48.00417,4,,*,×,×,×,×,×,HVD
+126,5.5,1,0,Hyderabad,HYDERABAD,India,flag_india.png,78.48667,17.38504,7,,*,×,×,×,×,×,HYD
+127,-5,1,1,Indianapolis,INDIANAPOLIS,United States,flag_united_states.png,-86.15807,39.7684,7,,*,×,×,×,×,×,IND
+128,8,1,0,Irkutsk,IRKUTSK,Russia,flag_russia.png,104.3,52.28333,7,,*,×,×,×,×,×,IKT
+129,5,1,0,Islamabad,ISLAMABAD,Pakistan,flag_pakistan.png,73.05729,33.71447,7,,*,×,×,×,×,×,ISB
+130,3,1,0,Istanbul,ISTANBUL,Turkey,flag_turkey.png,28.97541,41.00933,3,*,*,2,2,IST,24,24,IST
+131,4,1,0,Izhevsk,IZHEVSK,Russia,flag_russia.png,53.18333,56.83333,4,,*,×,×,×,×,×,IJK
+132,7,1,0,Jakarta,JAKARTA,Indonesia,flag_indonesia.png,106.8456,-6.20876,3,*,*,7,7,JKT,42,42,JKT
+133,3,1,0,Jeddah,JEDDAH,Saudi Arabia,flag_saudi_arabia.png,39.17278,21.54333,1,*,*,3,3,JED,30,29,JED
+134,2,1,42,Jerusalem,JERUSALEM,,,35.21371,31.76832,2,*,*,2,2,JRS,27,27,JRS
+135,2,1,0,Johannesburg,JOHANNESBURG,South Africa,flag_south_africa.png,28.04731,-26.2041,7,,*,×,×,×,×,×,JNB
+136,4.5,1,0,Kabul,KABUL,Afghanistan,flag_afghanistan.png,69.1717,34.52846,1,*,*,4.5,4.5,KBL,33,33,KBL
+137,2,1,0,Kaliningrad,KALININGRAD,Russia,flag_russia.png,20.51667,54.71667,7,,*,×,×,×,×,×,KGD
+138,3,1,0,Kampala,KAMPALA,Uganda,flag_uganda.png,32.58111,0.31361,7,,*,×,×,×,×,×,×
+139,5,1,0,Karachi,KARACHI,Pakistan,flag_pakistan.png,67.00994,24.86146,3,*,*,5,5,KHI,34,34,KHI
+140,5.75,1,0,Kathmandu,KATHMANDU,Nepal,flag_nepal.png,85.33333,27.7,4,*,*,5.75,5.75,KTM,36,36,KTM
+141,10,1,0,Khabarovsk,KHABAROVSK,Russia,flag_russia.png,135.08959,48.48692,7,,*,×,×,×,×,×,KHV
+142,2,1,2,Kharkiv,KHARKIV,Ukraine,flag_ukraine.png,36.23038,49.9935,7,,*,×,×,×,×,×,HRK
+143,2,1,0,Khartoum,KHARTOUM,Sudan,flag_sudan.png,32.53224,15.5501,7,,*,×,×,×,×,×,KRT
+144,-5,1,1,Kingston,KINGSTON,Canada,flag_canada.png,-76.48595,44.23117,7,,*,×,×,×,×,×,YGK
+145,-5,1,0,Kingston,KINGSTON,Jamaica,flag_jamaica.png,-76.79214,17.9926,5,*,*,-5,-5,KIN,86,86,KIN
+146,1,1,0,Kinshasa,KINSHASA,D.R. Congo,flag_d_r__congo.png,15.31389,-4.33167,7,,*,×,×,×,×,×,FIH
+147,14,1,0,Kiritimati,KIRITIMATI,Kiribati,flag_kiribati.png,-157.3563,1.81694,2,*,*,14,14,CXI,62,62,CXI
+148,5.5,1,0,Kolkata,KOLKATA,India,flag_india.png,88.36389,22.57265,5,,*,×,×,×,×,×,CCU
+149,7,1,0,Krasnoyarsk,KRASNOYARSK,Russia,flag_russia.png,92.92568,55.99925,4,,*,×,×,×,×,×,KJA
+150,8,1,0,Kuala Lumpur,KUALA LUMPUR,Malaysia,flag_malaysia.png,101.68685,3.139,4,*,*,8,8,KUL,43,43,KUL
+151,3,1,0,Kuwait City,KUWAIT CITY,Kuwait,flag_kuwait.png,47.97833,29.36972,7,,*,×,×,×,×,×,KWI
+152,2,1,2,Kyiv,KYIV,Ukraine,flag_ukraine.png,30.5234,50.4501,5,*,*,2,2,IEV,25,25,IEV
+153,-4,1,0,La Paz,LA PAZ,Bolivia,flag_bolivia.png,-68.14625,-16.49901,5,*,*,-4,-4,LPB,93,93,LPB
+154,1,1,0,Lagos,LAGOS,Nigeria,flag_nigeria.png,3.41798,6.44116,7,,*,×,×,×,×,×,LOS
+155,0,1,14,Las Palmas,LAS PALMAS,Canary Islands - Spain,flag_spain.png,-15.43606,28.13104,7,,*,×,×,×,×,×,LPA
+156,-8,1,1,Las Vegas,LAS VEGAS,United States,flag_united_states.png,-115.15912,36.12822,4,,*,×,×,×,×,×,LAS
+157,-5,1,0,Lima,LIMA,Peru,flag_peru.png,-77.04279,-12.04637,5,*,*,-5,-5,LIM,84,84,LIM
+158,0,1,2,Lisbon,LISBON,Portugal,flag_portugal.png,-9.15079,38.72654,4,*,*,0,0,LIS,3,3,LIS
+159,1,1,2,Ljubljana,LJUBLJANA,Slivenia,flag_slovenia.png,14.50807,46.05645,7,,*,×,×,×,×,×,LJU
+160,0,1,2,London,LONDON,UK,flag_uk.png,-0.12549,51.50852,1,*,*,0,0,LON,5,5,LON
+161,-8,1,1,Los Angeles,LOS ANGELES,United States,flag_united_states.png,-118.24368,34.05223,1,*,*,-8,-8,LAX,69,69,LAX
+162,-5,1,1,Louisville,LOUISVILLE,United States,flag_united_states.png,-85.75846,38.25266,7,,*,×,×,×,×,×,SDF
+163,1,1,0,Luanda,LUANDA,Angola,flag_angola.png,13.23444,-8.83833,7,,*,×,×,×,×,×,LAD
+164,2,1,0,Lubumbashi,LUBUMBASHI,D.R. Congo,flag_d_r__congo.png,27.47955,-11.66468,7,,*,×,×,×,×,×,FBM
+165,2,1,0,Lusaka,LUSAKA,Zambia,flag_zambia.png,28.28717,-15.40819,7,,*,×,×,×,×,×,LUN
+166,1,1,2,Luxembourg,LUXEMBOURG,Luxembourg,flag_luxembourg.png,6.13148,49.60791,7,,*,×,×,×,×,×,LUX
+167,2,1,2,Lviv,LVIV,Ukraine,flag_ukraine.png,24.02972,49.83968,7,,*,×,×,×,×,×,LWO
+168,8,1,0,Macau,MACAU,China,flag_china.png,113.54387,22.19874,11,,*,×,×,×,×,×,MFM
+169,1,1,2,Madrid,MADRID,Spain,flag_spain.png,-3.70379,40.41678,2,*,*,1,1,MAD,6,6,MAD
+170,11,1,0,Magadan,MAGADAN,Russia,flag_russia.png,150.8,59.55,3,,*,×,×,×,×,×,GDX
+171,1,1,0,Malabo,MALABO,Equaorial Guinea,flag_equaorial_guinea.png,8.78333,3.75,8,,*,×,×,×,×,×,SSG
+172,5,1,0,Male,MALE,Maldives,flag_maldives.png,73.51091,4.1742,7,,*,×,×,×,×,×,MLE
+173,3,1,0,Mamoudzou,MAMOUDZOU,France,flag_france.png,45.2278,-12.7806,7,,*,×,×,×,×,×,×
+174,-6,1,0,Managua,MANAGUA,Nicaragua,flag_nicaragua.png,-86.25139,12.13639,7,,*,×,×,×,×,×,MGA
+175,3,1,0,Manama,MANAMA,Bahrain,flag_bahrain.png,50.58333,26.21667,7,,*,×,×,×,×,×,×
+176,8,1,0,Manila,MANILA,Philippines,flag_philippines.png,120.98422,14.59951,2,*,*,8,8,MNL,48,48,MNL
+177,2,1,0,Maputo,MAPUTO,Mozambique,flag_mozambique.png,32.58333,-25.96667,7,,*,×,×,×,×,×,MPM
+178,-4,1,0,Marigot,MARIGOT,Saint Martin,flag_france.png,-63.08368,18.0696,7,,*,×,×,×,×,×,×
+179,-7,1,0,Mazatlan,MAZATLAN,Mexico,flag_mexico.png,-106.41528,23.23611,7,,*,×,×,×,×,×,MZT
+180,3,1,0,Mecca,MECCA,Saudi Arabia,flag_saudi_arabia.png,39.81667,21.41667,10,,*,×,×,×,×,×,×
+181,10,1,4,Melbourne,MELBOURNE,Australia,flag_australia.png,144.96328,-37.81411,5,,*,×,×,×,×,×,MEL
+182,-6,1,1,Memphis,MEMPHIS,United States,flag_united_states.png,-90.04898,35.14953,7,,*,×,×,×,×,×,MEM
+183,1,1,2,Messina,MESSINA,Italy,flag_italy.png,15.55402,38.19381,7,,*,×,×,×,×,×,QME
+184,-6,1,0,Mexico City,MEXICO CITY,Mexico,flag_mexico.png,-99.13321,19.43261,2,*,*,-6,-6,MEX,75,75,MEX
+185,-5,1,1,Miami,MIAMI,United States,flag_united_states.png,-80.22644,25.78897,7,,*,×,×,×,×,×,MIA
+186,-11,1,0,Midway,MIDWAY,United States,flag_united_states.png,-177.37634,28.20884,2,,*,×,×,×,×,×,MDY
+187,1,1,2,Milan,MILAN,Italy,flag_italy.png,9.18652,45.46545,3,,*,×,×,×,×,×,MIL
+188,-6,1,1,Milwaukee,MILWAUKEE,United States,flag_united_states.png,-87.90647,43.0389,7,,*,×,×,×,×,×,MKE
+189,3,1,0,Minsk,MINSK,Belarus,flag_belarus.png,27.56667,53.9,7,,*,×,×,×,×,×,MSQ
+190,3,1,0,Mogadishu,MOGADISHU,Somalia,flag_somalia.png,45.34597,2.04603,7,,*,×,×,×,×,×,MGQ
+191,0,1,0,Monrovia,MONROVIA,Liberia,flag_liberia.png,-10.79716,6.30077,7,,*,×,×,×,×,×,MLW
+192,-3,1,0,Montevideo,MONTEVIDEO,Uruguay,flag_uruguay.png,-56.18194,-34.88361,7,*,*,-3,-3,MVD,98,98,MVD
+193,-5,1,1,Montreal,MONTREAL,Canada,flag_canada.png,-73.56532,45.50811,6,,*,×,×,×,×,×,YMQ
+194,3,1,0,Moscow,MOSCOW,Russia,flag_russia.png,37.6173,55.75583,1,*,*,3,4,MOW,28,31,MOW
+195,5.5,1,0,Mumbai,MUMBAI,India,flag_india.png,72.87766,19.07598,5,,*,×,×,×,×,×,BOM
+196,1,1,2,Munich,MUNICH,Germany,flag_germany.png,11.58198,48.13513,5,,*,×,×,×,×,×,MUC
+197,4,1,0,Muscat,MUSCAT,Oman,flag_oman.png,58.54,23.61,7,,*,×,×,×,×,×,MCT
+198,1,1,0,N'Djamena,N'DJAMENA,Chad,flag_chad.png,15.05281,12.11166,7,,*,×,×,×,×,×,NDJ
+199,3,1,0,Nairobi,NAIROBI,Kenya,flag_kenya.png,36.82195,-1.29207,1,,*,×,×,×,×,×,NBO
+200,1,1,2,Naples,NAPLES,Italy,flag_italy.png,14.26812,40.85177,5,,*,×,×,×,×,×,NAP
+201,1,1,2,Naters,NATERS,Switzerland,flag_switzerland.png,7.99579,46.32728,7,,*,×,×,×,×,×,×
+202,-5,1,1,New York,NEW YORK,United States,flag_united_states.png,-74.00597,40.71435,1,*,*,-5,-5,NYC,89,89,NYC
+203,1,1,0,Niamey,NIAMEY,Niger,flag_niger.png,2.11252,13.51267,7,,*,×,×,×,×,×,NIM
+204,0,1,0,Nouakchott,NOUAKCHOTT,Mauritania,flag_mauritania.png,-15.97842,18.08406,7,,*,×,×,×,×,×,NKC
+205,11,1,0,Noumea,NOUMEA,New Caledonia,flag_new_caledonia.png,166.458,-22.2758,2,*,*,11,11,NOU,57,57,NOU
+206,7,1,0,Novokuznetsk,NOVOKUZNETSK,Russia,flag_russia.png,87.11667,53.75,7,,*,×,×,×,×,×,NOZ
+207,7,1,0,Novosibirsk,NOVOSIBIRSK,Russia,flag_russia.png,82.93333,55.01667,2,*,*,6,7,OVB,37,39,OVB
+208,13,1,0,Nuku'alofa,NUKU'ALOFA,Tonga,flag_tonga.png,-175.2,-21.13333,4,*,*,13,13,TBU,61,61,TBU
+209,-2,1,31,Nuuk,NUUK,Greenland,flag_greenland.png,-51.72141,64.18362,7,,*,×,×,×,×,×,GOH
+210,6,1,0,Omsk,OMSK,Russia,flag_russia.png,73.38333,54.96667,4,,*,×,×,×,×,×,OMS
+211,9,1,0,Osaka,OSAKA,Japan,flag_japan.png,135.50217,34.69374,4,,*,×,×,×,×,×,OSA
+212,1,1,2,Oslo,OSLO,Norway,flag_norway.png,10.75225,59.91387,4,*,*,1,1,OSL,13,13,OSL
+213,-5,1,1,Ottawa,OTTAWA,Canada,flag_canada.png,-75.69324,45.41463,5,,*,×,×,×,×,×,YOW
+214,0,1,0,Ouagadougou,OUAGADOUGOU,Burkina Faso,flag_burkina_faso.png,-1.53386,12.36464,7,,*,×,×,×,×,×,OUA
+215,-11,1,0,Pago Pago,PAGO PAGO,American Samoa,flag_american_samoa.png,-170.70419,-14.27555,2,*,*,-11,-11,PPG,63,63,PPG
+216,1,1,2,Palermo,PALERMO,Italy,flag_italy.png,13.36127,38.11569,7,,*,×,×,×,×,×,PMO
+217,-5,1,0,Panama City,PANAMA CITY,Panama,flag_panama.png,-79.51879,8.99427,5,,*,×,×,×,×,×,PTY
+218,-10,1,0,Papeete,PAPEETE,Tahiti - French Polynesia,flag_french_polynesia.png,-149.55865,-17.53465,2,,*,×,×,×,×,×,PPT
+219,-3,1,0,Paramaribo,PARAMARIBO,Suriname,flag_suriname.png,-55.16788,5.8232,7,,*,×,×,×,×,×,PBM
+220,1,1,2,Paris,PARIS,France,flag_france.png,2.35222,48.85661,3,*,*,1,1,PAR,7,7,PAR
+221,5,1,0,Perm,PERM,Russia,flag_russia.png,56.24889,58.01389,4,,*,×,×,×,×,×,PEE
+222,8,1,0,Perth,PERTH,Australia,flag_australia.png,115.85747,-31.953,5,*,*,8,8,PER,46,46,PER
+223,12,1,0,Petropavlovsk-Kamchatsky,KAMCHATKA,Russia,flag_russia.png,158.65,53.01667,3,,*,×,×,×,×,×,PKC
+224,-5,1,1,Philadelphia,PHILADELPHIA,United States,flag_united_states.png,-75.16379,39.95233,6,*,*,-5,-5,PHL,87,87,PHL
+225,7,1,0,Phnom Penh,PHNOM PENH,Cambodia,flag_cambodia.png,104.91745,11.55883,7,,*,×,×,×,×,×,PNH
+226,-7,1,0,Phoenix,PHOENIX,United States,flag_united_states.png,-112.07404,33.44838,5,*,*,-7,-7,PHX,72,72,PHX
+227,1,1,2,Podgorica,PODGORICA,Montenegro,flag_montenegro.png,19.26865,42.44257,7,,*,×,×,×,×,×,TGD
+228,-1,1,2,Ponta Delgada,PONTA DELGADA,Portugal,flag_portugal.png,-25.67495,37.74224,7,,*,×,×,×,×,×,PDL
+229,4,1,0,Port Louis,PORT LOUIS,Mauritius,flag_mauritius.png,57.49638,-20.16528,7,,*,×,×,×,×,×,×
+230,-5,1,1,Port-au-Prince,PORT-AU-PRINCE,Haiti,flag_haiti.png,-72.33641,18.53927,7,,*,×,×,×,×,×,PAP
+231,-8,1,1,Portland,PORTLAND,United States,flag_united_states.png,-122.67621,45.52345,4,,*,×,×,×,×,×,PDX
+232,1,1,2,Prague,PRAGUE,Czech,flag_czech.png,14.4378,50.07554,7,,*,×,×,×,×,×,PRG
+233,-1,1,0,Praia,PRAIA,Cabo Verde,flag_cape_verde.png,-23.51267,14.93046,1,*,*,-1,-1,RAI,101,101,RAI
+234,9,1,0,Pyongyang,PYONGYANG,North Korea,flag_north_korea.png,125.75377,39.03186,5,,*,×,×,×,×,×,FNJ
+235,-5,1,0,Quito,QUITO,Ecuador,flag_ecuador.png,-78.49601,-0.20082,7,,*,×,×,×,×,×,UIO
+236,0,1,15,Rabat,RABAT,Morocco,flag_morocco.png,-6.83272,34.01505,8,,*,×,×,×,×,×,RBA
+237,-3,1,0,Recife,RECIFE,Brazil,flag_brazil.png,-34.87738,-8.04707,7,,*,×,×,×,×,×,REC
+238,-6,1,0,Regina,REGINA,Canada,flag_canada.png,-104.60667,50.45472,7,,*,×,×,×,×,×,YQR
+239,0,1,0,Reykjavik,REYKJAVIK,Iceland,flag_iceland.png,-21.89521,64.13534,2,*,*,0,0,REK,2,2,REK
+240,2,1,2,Riga,RIGA,Latvia,flag_latvia.png,24.10519,56.94965,4,,*,×,×,×,×,×,RIX
+241,-3,1,0,Rio de Janeiro,RIO DE JANEIRO,Brazil,flag_brazil.png,-43.20071,-22.9134,1,*,*,-3,-3,RIO,99,99,RIO
+242,3,1,0,Riyadh,RIYADH,Saudi Arabia,flag_saudi_arabia.png,46.72417,24.71167,7,,*,×,×,×,×,×,RUH
+243,1,1,2,Rome,ROME,Italy,flag_italy.png,12.48252,41.89292,2,*,*,1,1,ROM,14,14,ROM
+244,-4,1,1,Saint John,SAINT JOHN,Canada,flag_canada.png,-66.05583,45.27266,7,,*,×,×,×,×,×,YSJ
+245,-4,1,0,Saint John's,SAINT JOHN'S,Antigua and Barbuda,flag_antigua_and_barbuda.png,-61.8445,17.11502,7,,*,×,×,×,×,×,×
+246,4,1,0,Saint-Denis,SAINT-DENIS,Reunion,flag_france.png,55.4516,-20.88206,7,,*,×,×,×,×,×,RUN
+247,3,1,0,Saint-Petersburg,SAINT-PETERSBURG,Russia,flag_russia.png,30.3351,59.93428,6,,*,×,×,×,×,×,LED
+248,4,1,0,Samara,SAMARA,Russia,flag_russia.png,50.16667,53.23333,3,,*,×,×,×,×,×,KUF
+249,-6,1,1,San Antonio,SAN ANTONIO,United States,flag_united_states.png,-98.49363,29.42412,7,,*,×,×,×,×,×,SAT
+250,-8,1,1,San Diego,SAN DIEGO,United States,flag_united_states.png,-117.15726,32.71533,5,,*,×,×,×,×,×,SAN
+251,-8,1,1,San Francisco,SAN FRANCISCO,United States,flag_united_states.png,-122.41942,37.77493,3,*,*,-8,-8,SFO,67,67,SFO
+252,-6,1,0,San Jose,SAN JOSE,Costa Rica,flag_costa_rica.png,-84.08199,9.9268,5,,*,×,×,×,×,×,SJO
+253,-8,1,1,San Jose,SAN JOSE,United States,flag_united_states.png,-121.89496,37.33939,7,,*,×,×,×,×,×,SJC
+254,-4,1,0,San Juan,SAN JUAN,Puerto Rico,flag_puerto_rico.png,-66.06919,18.45055,5,*,*,-4,-4,SJU,94,94,SJU
+255,1,1,2,San Marino,SAN MARINO,San Marino,flag_san_marino.png,12.45778,43.94236,7,,*,×,×,×,×,×,×
+256,-6,1,0,San Salvador,SAN SALVADOR,El Salvador,flag_el_salvador.png,-89.20181,13.70688,6,,*,×,×,×,×,×,SAL
+257,3,1,0,Sana'a,SANA'A,Yemen,flag_yemen.png,44.20746,15.35203,7,,*,×,×,×,×,×,SAH
+258,-4,1,27,Santiago,SANTIAGO,Chile,flag_chile.png,-70.642,-33.46912,1,*,*,-4,-4,SCL,92,92,SCL
+259,-4,1,0,Santo Domingo,SANTO DOMINGO,Dominican,flag_dominican.png,-69.96508,18.49636,7,,*,×,×,×,×,×,SDQ
+260,-3,1,0,Sao Paulo,SAO PAULO,Brazil,flag_brazil.png,-46.63331,-23.55052,6,,*,×,×,×,×,×,SAO
+261,-8,1,1,Seattle,SEATTLE,United States,flag_united_states.png,-122.33207,47.60621,2,*,*,-8,-8,SEA,68,68,SEA
+262,9,1,0,Seoul,SEOUL,South Korea,flag_south_korea.png,126.97797,37.56654,3,*,*,9,9,SEL,51,51,SEL
+263,8,1,0,Shanghai,SHANGHAI,China,flag_china.png,121.4737,31.23042,2,*,*,8,8,SHA,49,49,SHA
+264,8,1,0,Shenzhen,SHENZHEN,China,flag_china.png,114.05787,22.5431,11,,*,×,×,×,×,×,SZX
+265,8,1,0,Singapore,SINGAPORE,Singapore,flag_singapore.png,103.84613,1.29287,2,*,*,8,8,SIN,44,44,SIN
+266,1,1,2,Skopje,SKOPJE,Macedonia,flag_macedonia.png,21.428,41.99735,7,,*,×,×,×,×,×,SKP
+267,2,1,2,Sofia,SOFIA,Bulgaria,flag_bulgaria.png,23.32167,42.69784,5,*,*,2,2,SOF,21,21,SOF
+268,-3.5,1,1,St. John's,ST. JOHN'S,Canada,flag_canada.png,-52.71448,47.55985,2,*,*,-3.5,-3.5,YYT,96,96,YYT
+269,1,1,2,Stockholm,STOCKHOLM,Sweden,flag_sweden.png,18.06491,59.32893,2,*,*,1,1,STO,17,17,STO
+270,12,1,0,Suva,SUVA,Fiji,flag_fiji.png,178.4419,-18.1416,2,*,*,12,12,SUV,59,59,SUV
+271,10,1,4,Sydney,SYDNEY,Australia,flag_australia.png,151.20699,-33.86749,1,*,*,10,10,SYD,56,55,SYD
+272,8,1,0,Taipei,TAIPEI,Taiwan,flag_taiwan.png,121.53837,25.059,4,*,*,8,8,TPE,50,50,TPE
+273,2,1,2,Tallinn,TALLINN,Estonia,flag_estonia.png,24.75357,59.43696,7,,*,×,×,×,×,×,TLL
+274,12,1,0,Tarawa,TARAWA,Kiribati,flag_kiribati.png,172.97905,1.32905,2,,*,×,×,×,×,×,TRW
+275,5,1,0,Tashkent,TASHKENT,Uzbekistan,flag_uzbekistan.png,69.21667,41.26667,7,,*,×,×,×,×,×,TAS
+276,4,1,0,Tbilisi,TBILISI,Georgia,flag_georgia.png,44.793,41.70998,7,,*,×,×,×,×,×,TBS
+277,-6,1,0,Tegucigalpa,TEGUCIGALPA,Honduras,flag_honduras.png,-87.21012,14.06857,7,,*,×,×,×,×,×,TGU
+278,3.5,1,0,Tehran,TEHRAN,Iran,flag_iran.png,51.42294,35.69622,1,*,*,3.5,3.5,THR,31,30,THR
+279,8,1,0,Tianjin,TIANJIN,China,flag_china.png,117.20098,39.08416,7,,*,×,×,×,×,×,TSN
+280,-8,1,1,Tijuana,TIJUANA,Mexico,flag_mexico.png,-117.03825,32.51495,11,*,*,-8,-8,TIJ,70,70,TIJ
+281,9,1,0,Tokyo,TOKYO,Japan,flag_japan.png,139.69171,35.68949,1,*,*,9,9,TYO,52,52,TYO
+282,-5,1,1,Toronto,TORONTO,Canada,flag_canada.png,-79.38318,43.65323,4,*,*,-5,-5,YTO,83,83,YTO
+283,2,1,0,Tripoli,TRIPOLI,Libya,flag_libya.png,13.18751,32.87617,7,,*,×,×,×,×,×,TIP
+284,1,1,0,Tunis,TUNIS,Tunisia,flag_tunisia.png,10.16596,36.81881,7,,*,×,×,×,×,×,TUN
+285,1,1,2,Turin,TURIN,Italy,flag_italy.png,7.68568,45.07098,5,,*,×,×,×,×,×,TRN
+286,5,1,0,Ufa,UFA,Russia,flag_russia.png,55.96667,54.75,4,,*,×,×,×,×,×,UFA
+287,8,1,0,Ulaanbaatar,ULAANBAATAR,Mongolia,flag_mongolia.png,106.90554,47.92138,2,,*,×,×,×,×,×,ULN
+288,1,1,2,Vaduz,VADUZ,Liechtenstein,flag_liechtenstein.png,9.5207,47.14137,7,,*,×,×,×,×,×,×
+289,1,1,2,Valletta,VALLETTA,Malta,flag_malta.png,14.51411,35.89779,7,,*,×,×,×,×,×,×
+290,-7,1,0,Vancouver,VANCOUVER,Canada,flag_canada.png,-123.11393,49.26123,4,*,*,-8,-8,YVR,66,66,YVR
+291,1,1,2,Verona,VERONA,Italy,flag_italy.png,10.99166,45.43836,7,,*,×,×,×,×,×,VRN
+292,4,1,0,Victoria,VICTORIA,Seychelles,flag_seychelles.png,55.45238,-4.62126,7,,*,×,×,×,×,×,×
+293,1,1,2,Vienna,VIENNA,Austria,flag_austria.png,16.37382,48.20817,2,,*,×,×,×,×,×,VIE
+294,2,1,2,Vilnius,VILNIUS,Lithuania,flag_lithuania.png,25.27965,54.68715,7,,*,×,×,×,×,×,VNO
+295,10,1,0,Vladivostok,VLADIVOSTOK,Russia,flag_russia.png,131.93333,43.16667,5,*,*,10,11,VVO,54,56,VVO
+296,3,1,0,Volgograd,VOLGOGRAD,Russia,flag_russia.png,44.51822,48.70902,7,,*,×,×,×,×,×,VOG
+297,1,1,2,Warsaw,WARSAW,Poland,flag_poland.png,21.01223,52.22968,4,*,*,1,1,WAW,19,19,WAW
+298,-5,1,1,Washington DC,WASHINGTON DC,United States,flag_united_states.png,-77.03646,38.90723,4,*,*,-5,-5,WAS,85,85,WAS
+299,12,1,5,Wellington,WELLINGTON,New Zealand,flag_new_zealand.png,174.77624,-41.28646,1,*,*,12,12,WLG,58,58,WLG
+300,-6,1,1,Winnipeg,WINNIPEG,Canada,flag_canada.png,-97.13749,49.89975,5,*,*,-6,-6,YWG,76,76,YWG
+301,9,1,0,Yakutsk,YAKUTSK,Russia,flag_russia.png,129.73333,62.03333,7,,*,×,×,×,×,×,YKS
+302,0,1,0,Yamoussoukro,YAMOUSSOUKRO,Cote d'lvoire,flag_cote_d_ivoire.png,-5.27334,6.80719,7,,*,×,×,×,×,×,ASK
+303,6.5,1,0,Yangon,YANGON,Myanmar,flag_myanmar.png,96.15,16.8,4,*,*,6.5,6.5,RGN,39,38,RGN
+304,1,1,0,Yaounde,YAOUNDE,Cameroon,flag_cameroon.png,11.51667,3.86667,7,,*,×,×,×,×,×,YAO
+305,5,1,0,Yekaterinburg,YEKATERINBURG,Russia,flag_russia.png,60.6,56.83333,5,,*,×,×,×,×,×,SVX
+306,4,1,0,Yerevan,YEREVAN,Armenia,flag_armenia.png,44.51667,40.18333,7,,*,×,×,×,×,×,EVN
+307,11,1,0,Yuzhno-Sakhalinsk,YUZHNO-SAKHALINSK,Russia,flag_russia.png,142.73333,46.96667,7,,*,×,×,×,×,×,UUS
+308,1,1,2,Zagreb,ZAGREB,Croatia,flag_croatia.png,15.9779,45.81303,7,,*,×,×,×,×,×,ZAG
+309,1,1,2,Zurich,ZURICH,Switzerland,flag_switzerland.png,8.53918,47.36865,4,*,*,1,1,ZRH,11,11,ZRH
+310,8.75,1,0,Eucla,EUCLA,Australia,flag_australia.png,128.889304,-31.677126,7,,,×,×,×,×,×,EUC
+311,10.5,0.5,18,Lord Howe Island,LORD HOWE ISLAND,Australia,flag_australia.png,159.070353,-31.531296,7,,,×,×,×,×,×,LDH
+312,11,1,4,Norfolk Island,NORFOLK ISLAND,Australia,flag_australia.png,167.95,-29.033333,7,,,×,×,×,×,×,NLK
+313,-12,1,0,Baker Island,BAKER ISLAND,United States,flag_united_states.png,-176.476908,0.193627,7,,,×,×,×,×,×,---
+314,-9.5,1,0,Marquesas Islands,MARQUESAS ISLANDS,France,flag_france.png,-139.039434,-9.802781,7,,,×,×,×,×,×,NHV

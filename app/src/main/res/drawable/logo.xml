@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- art/icon.svg without its background and margins. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="30.8dp"
+    android:viewportWidth="288"
+    android:viewportHeight="316">
+    <group
+        android:translateX="-112"
+        android:translateY="-98">
+        <path
+            android:pathData="M150,108 H196 A28,28 0 0,1 224,136 V240 A28,28 0 0,1 196,268 H150 A28,28 0 0,1 122,240 V136 A28,28 0 0,1 150,108 Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="20"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M132,314 H380 A20,20 0 0,1 400,334 V358 A56,56 0 0,1 344,414 H168 A56,56 0 0,1 112,358 V334 A20,20 0 0,1 132,314 Z M194,364 A18,18 0 1,0 158,364 A18,18 0 1,0 194,364 Z" />
+    </group>
+</vector>

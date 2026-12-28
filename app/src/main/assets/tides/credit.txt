@@ -1,0 +1,13 @@
+the ports come from the open waters tide database (github.com/openwatersio/slackwater-database), release 2026-09-24. they were picked, rounded and put in another form for the watch.
+
+most of them: Hart-Davis, M., Dettmering, D., Seitz, F. (2025), TICON-4: TIdal CONstants based on GESLA-4 sea-level records, SEANOE, doi.org/10.17882/109129. licensed CC BY 4.0, creativecommons.org/licenses/by/4.0
+
+norway: Kartverket / Norwegian Mapping Authority, Hydrographic Service. licensed CC BY 4.0
+
+united states: National Oceanic and Atmospheric Administration (NOAA), public domain. some in canada: open waters, after the Canadian Hydrographic Service.
+
+place names: GeoNames, geonames.org, licensed CC BY 4.0
+
+how the watch takes a port was learned with the help of better-tides-casio-gshock by Matthieu Cresh (github.com/MatthieuCresh/better-tides-casio-gshock) and GShockAPI by Ivo Zivkov (github.com/izivkov/GShockAPI).
+
+tides are worked out from past measurements. wind, storms and rivers are not in them. not for navigation.

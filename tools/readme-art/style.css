@@ -1,0 +1,6 @@
+@font-face { font-family: Urbanist; src: url(../../app/src/main/res/font/urbanist.ttf); font-weight: 100 900; }
+* { margin: 0; box-sizing: border-box; }
+body { background: #000; color: #fff; font-family: Urbanist, sans-serif; overflow: hidden; }
+.phone { width: 270px; padding: 7px; border-radius: 38px; background: linear-gradient(135deg, #6b6b70, #2a2a2d 45%, #55555a); }
+.phone div { padding: 5px; border-radius: 31px; background: #000; }
+.phone img { display: block; width: 100%; border-radius: 26px; }

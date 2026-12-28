@@ -1,0 +1,103 @@
+name: Release
+
+# By hand, from main: tests, builds and signs the app, and publishes it under the version after the last one.
+on:
+  workflow_dispatch:
+    inputs:
+      release_type:
+        description: "release type"
+        default: patch
+        required: true
+        type: choice
+        options:
+          - patch
+          - minor
+          - major
+      summary:
+        description: "first paragraph of the release notes"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Require main
+        run: test "$GITHUB_REF" = refs/heads/main || { echo "::error::a release is made from main"; exit 1; }
+
+      - uses: actions/checkout@v5.0.0
+        with:
+          fetch-depth: 0 # with the tags
+
+      - name: Version
+        env:
+          RELEASE_TYPE: ${{ inputs.release_type }}
+        run: |
+          LAST="$(git tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-version:refname | head -n 1)"
+          IFS=. read -r major minor patch <<< "${LAST#v}"
+          case "$RELEASE_TYPE" in
+            major) VERSION="$((major + 1)).0.0" ;;
+            minor) VERSION="${major:-0}.$((minor + 1)).0" ;;
+            patch) VERSION="${major:-0}.${minor:-0}.$((patch + 1))" ;;
+            *) echo "::error::unknown release type"; exit 1 ;;
+          esac
+          echo "${LAST:-no release yet} -> v$VERSION" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v5.0.0
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Test
+        run: ./gradlew :app:testDebugUnitTest --console=plain
+
+      - name: Key
+        env:
+          KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          test -n "$KEY" || { echo "::error::the secret ANDROID_KEYSTORE_BASE64 is not set"; exit 1; }
+          echo "$KEY" | base64 -d > "$RUNNER_TEMP/release.jks"
+
+      - name: Build
+        env:
+          ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/release.jks
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: laras
+        run: ./gradlew :app:assembleRelease -PlarasVersion="$VERSION" --console=plain
+
+      - name: Check the signature
+        # The certificate that is registered for com.kotaksempit.laras in the Android Developer Console.
+        env:
+          CERTIFICATE: 4d2a839634ec8ad51eaf40068ac328a5d9841e53ac938f6af484c5501bccfc8d
+        run: |
+          APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner"
+          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee certificates.txt
+          grep -q "certificate SHA-256 digest: $CERTIFICATE" certificates.txt
+          mv app/build/outputs/apk/release/app-release.apk "Laras-$VERSION.apk"
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY: ${{ inputs.summary }}
+        run: |
+          # GitHub adds its list of changes below.
+          { test -z "$SUMMARY" || printf '%s\n\n' "$SUMMARY"
+            echo "Install Laras-$VERSION.apk on a phone with Android 13 or later. It updates the release before it and keeps its data."
+          } > notes.md
+          gh release create "v$VERSION" "Laras-$VERSION.apk" --target "$GITHUB_SHA" --title "Laras v$VERSION" --notes-file notes.md --generate-notes
+
+      - name: Remove the key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.jks"

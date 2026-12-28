@@ -1,0 +1,5 @@
+<resources>
+    <!-- The dev build wears the icon inverted, to tell the two apart on one phone. -->
+    <color name="launcher_background">#FFFFFF</color>
+    <color name="launcher_mark">#1F1F1F</color>
+</resources>
