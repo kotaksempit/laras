@@ -5,12 +5,14 @@ import android.content.ActivityNotFoundException
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.net.Uri
 import android.provider.Settings
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
@@ -77,6 +79,7 @@ fun NotificationSettings(state: WatchUiState, onBack: () -> Unit) {
     if (alerts) return AlertingSettings(state) { alerts = false }
     val context = LocalContext.current
     var allowed by remember { mutableStateOf(mayReadNotifications(context)) }
+    var asked by rememberSaveable { mutableStateOf(false) }
     LifecycleResumeEffect(Unit) {
         allowed = mayReadNotifications(context) // the owner may come back from Android's question
         onPauseOrDispose {}
@@ -98,11 +101,15 @@ fun NotificationSettings(state: WatchUiState, onBack: () -> Unit) {
                 Value("–", Ink.Dim)
             } else {
                 PillSwitch(on) { want ->
-                    if (want && !allowed) askToReadNotifications(context)
+                    if (want && !allowed) {
+                        asked = true
+                        askToReadNotifications(context)
+                    }
                     if (want != (taken != 0)) change(state, Setting.MESSAGES) { if (want) 1 else 0 }
                 }
             }
         }
+        if (asked && !allowed) MaybeBlocked(context)
         AnimatedVisibility(on) {
             OptionRow("during a run", listOf("show", "hide"), if (taken == HIDDEN_IN_RUNS) 1 else 0, note = "while the watch times a run") { chosen ->
                 change(state, Setting.MESSAGES) { if (chosen == 1) HIDDEN_IN_RUNS else 1 }
@@ -133,6 +140,23 @@ private fun askToReadNotifications(context: Context) {
             PacketLog.note("notifications: no page to allow it")
         }
     }
+}
+
+/**
+ * Android refuses this to an app from a downloaded file until its owner lifts that, and does not say how. An app cannot
+ * find out whether that is why, so this is for everyone who was asked and has not allowed it.
+ */
+@Composable
+private fun MaybeBlocked(context: Context) {
+    Hint(
+        "if android denied access: it does that to apps that are not from a store. in its settings, tap the three dots " +
+            "at the top right, then \"allow restricted settings\". then turn this on again.",
+    )
+    TextAction("open settings", Tone.Secondary, size = 16) {
+        runCatching { context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null))) }
+            .onFailure { PacketLog.note("notifications: no settings, ${it.javaClass.simpleName}") }
+    }
+    Spacer(Modifier.height(14.dp))
 }
 
 private fun WatchUiState.alerting(settings: List<Setting>): Alerting? =

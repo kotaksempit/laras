@@ -28,7 +28,7 @@
 - **Runs:** distance, pace, laps and a pace graph for every run on the watch. The phone can record the path, and a run can be saved as a TCX file for other sports apps.
 - **Steps:** every day hour by hour, against your goal.
 - **Tides:** 3,500+ ports around the world. Find one near you or by name and send it to the watch.
-- **Notifications and calls:** choose which apps get through. What you clear on the phone goes away on the watch too.
+- **Notifications and calls:** choose which apps get through. What you clear on the phone goes away on the watch too. If Android denies access, open its settings for Laras, tap the three dots, then *Allow restricted settings*: it blocks this for apps that are not from a store.
 - **Timers:** save sets such as warm up, run and cool down, and send one to the watch with a tap.
 - **Solar charge:** see whether the MTG-B4000 got enough light to keep its charge, when its time was last corrected, and what its self check says.
 - **Hands:** put a hand of the MTG-B4000 right from the phone when it is off. The watch finds the place of its large hands by itself.
