@@ -1,0 +1,144 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Urbanist";
+      src: url("assets/fonts/urbanist.ttf");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      color: #f2f2f2;
+      font-family: "Urbanist", sans-serif;
+      overflow: hidden;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+    }
+    /* A watch at each side: 1150 px high, cut by the edge of the frame. */
+    .side {
+      position: absolute;
+      top: -35px;
+      height: 1150px;
+    }
+    #end-gbx {
+      left: -275px;
+    }
+    #end-mtg {
+      left: 1396px;
+    }
+    .row {
+      position: absolute;
+      left: 0;
+      width: 1920px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .lockup {
+      top: 286px;
+      gap: 36px;
+    }
+    .lockup svg {
+      width: 136px;
+      height: 136px;
+      overflow: visible;
+    }
+    .lockup .name {
+      font-size: 140px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+    .claim {
+      top: 474px;
+      font-size: 60px;
+      font-weight: 600;
+    }
+    .cta {
+      top: 606px;
+    }
+    .cta .in {
+      padding: 16px 44px 18px;
+      border-radius: 999px;
+      background: #fff;
+      color: #000;
+      font-size: 42px;
+      font-weight: 700;
+    }
+    .sub {
+      top: 728px;
+      font-size: 34px;
+      font-weight: 500;
+      color: #a0a0a6;
+    }
+    .note {
+      top: 916px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #8a8a90;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="end"
+    data-width="1920"
+    data-height="1080"
+    data-composition-variables='[{"id":"endClaim","type":"string","label":"Claim","default":"Your G-Shock companion"},{"id":"endLink","type":"string","label":"Link","default":"github.com/kotaksempit/laras"},{"id":"endSub","type":"string","label":"Under the link","default":"Android 13+ · free and open source"},{"id":"endNote","type":"string","label":"Note","default":"A personal project, not made or approved by Casio."}]'
+  >
+    <div id="end-watches" class="clip layer" data-start="0" data-duration="4.75" data-track-index="0">
+      <img id="end-gbx" class="side" src="assets/watches/gbx-100.webp" alt="" />
+      <img id="end-mtg" class="side" src="assets/watches/mtg-b4000.webp" alt="" />
+    </div>
+
+    <div id="end-lockup" class="clip row lockup" data-start="0" data-duration="4.75" data-track-index="1">
+      <!-- The app's icon, art/icon.svg, with its three parts named so that each can move. -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+        <rect id="end-icon-ground" width="512" height="512" rx="120" fill="#1F1F1F" />
+        <rect id="end-icon-screen" x="122" y="108" width="102" height="160" rx="28" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" />
+        <path id="end-icon-band" d="M132,314 H380 A20,20 0 0,1 400,334 V358 A56,56 0 0,1 344,414 H168 A56,56 0 0,1 112,358 V334 A20,20 0 0,1 132,314 Z M194,364 A18,18 0 1,0 158,364 A18,18 0 1,0 194,364 Z" fill="#FFFFFF" fill-rule="evenodd" />
+      </svg>
+      <div id="end-name" class="name">Laras</div>
+    </div>
+
+    <div id="end-claim" class="clip row claim" data-start="1.1" data-duration="3.65" data-track-index="2">
+      <span class="in" data-var-text="endClaim">Your G-Shock companion</span>
+    </div>
+    <div id="end-cta" class="clip row cta" data-start="1.9" data-duration="2.85" data-track-index="3">
+      <span class="in" data-var-text="endLink">github.com/kotaksempit/laras</span>
+    </div>
+    <div id="end-sub" class="clip row sub" data-start="2" data-duration="2.75" data-track-index="4">
+      <span class="in" data-var-text="endSub">Android 13+ · free and open source</span>
+    </div>
+    <div id="end-note" class="clip row note" data-start="2.15" data-duration="2.6" data-track-index="5">
+      <span class="in" data-var-text="endNote">A personal project, not made or approved by Casio.</span>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+
+      // Both watches come in from the sides and stop.
+      tl.fromTo("#end-gbx", { x: -560, opacity: 0 }, { x: 0, opacity: 0.45, duration: 1.0, ease: "expo.out" }, 0);
+      tl.fromTo("#end-mtg", { x: 560, opacity: 0 }, { x: 0, opacity: 0.45, duration: 1.0, ease: "expo.out" }, 0);
+
+      // The icon is put together: its ground, the screen drawn round, the band pushed up. Then the name is uncovered.
+      tl.fromTo("#end-icon-ground", { transformOrigin: "50% 50%", scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.02);
+      tl.fromTo("#end-icon-screen", { strokeDasharray: 480, strokeDashoffset: 480 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, 0.18);
+      tl.fromTo("#end-icon-band", { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 0.4);
+      tl.fromTo("#end-name", { clipPath: "inset(0% 100% 0% 0%)", x: -24 }, { clipPath: "inset(0% 0% 0% 0%)", x: 0, duration: 0.5, ease: "power3.out" }, 0.5);
+
+      tl.fromTo("#end-claim .in", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, 1.15);
+      tl.fromTo("#end-cta .in", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.5)" }, 1.92);
+      tl.fromTo("#end-sub .in", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 2.05);
+      tl.fromTo("#end-note .in", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 2.2);
+
+      window.__timelines["end"] = tl;
+    })();
+  </script>
+</template>

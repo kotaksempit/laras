@@ -1,0 +1,87 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Urbanist";
+      src: url("assets/fonts/urbanist.ttf");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      color: #f2f2f2;
+      font-family: "Urbanist", sans-serif;
+      overflow: hidden;
+    }
+    /* The one thing to remember, alone in the middle of the frame. */
+    .row {
+      position: absolute;
+      left: 0;
+      width: 1920px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .row span {
+      display: inline-block;
+      opacity: 0;
+    }
+    .first {
+      top: 268px;
+      font-size: 220px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -5px;
+    }
+    .second {
+      top: 512px;
+      font-size: 96px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -1.5px;
+    }
+    .fact {
+      font-size: 42px;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #a0a0a6;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="promise"
+    data-width="1920"
+    data-height="1080"
+    data-composition-variables='[{"id":"promiseFact1","type":"string","label":"Fact 1","default":"No server. Steps, runs and paths are kept in the app."},{"id":"promiseFact2","type":"string","label":"Fact 2","default":"Notifications are only passed on to the watch."}]'
+  >
+    <div id="promise-first" class="clip row first" data-start="0" data-duration="4.7" data-track-index="0">
+      <span class="w">No</span> <span class="w">account.</span>
+    </div>
+    <div id="promise-second" class="clip row second" data-start="0.45" data-duration="4.25" data-track-index="1">
+      <span class="w">Your</span> <span class="w">data</span> <span class="w">stays</span> <span class="w">on</span> <span class="w">your</span> <span class="w">phone.</span>
+    </div>
+    <div id="promise-fact1" class="clip row fact" style="top: 688px" data-start="1.35" data-duration="3.35" data-track-index="2">
+      <span class="in" data-var-text="promiseFact1">No server. Steps, runs and paths are kept in the app.</span>
+    </div>
+    <div id="promise-fact2" class="clip row fact" style="top: 748px" data-start="1.65" data-duration="3.05" data-track-index="3">
+      <span class="in" data-var-text="promiseFact2">Notifications are only passed on to the watch.</span>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      const show = [{ opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }];
+
+      // "No account." lands on the beat, large; the second line follows a beat later, word by word.
+      tl.fromTo("#promise-first .w", { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, stagger: 0.1, ease: "power3.out" }, 0.04);
+      tl.fromTo("#promise-second .w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, stagger: 0.07, ease: "power2.out" }, 0.52);
+      tl.fromTo("#promise-fact1 .in", ...show, 1.4);
+      tl.fromTo("#promise-fact2 .in", ...show, 1.7);
+
+      tl.to("#promise-first .w, #promise-second .w, #promise-fact1 .in, #promise-fact2 .in", { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, 4.45);
+
+      window.__timelines["promise"] = tl;
+    })();
+  </script>
+</template>

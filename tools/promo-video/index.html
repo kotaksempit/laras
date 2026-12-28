@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      #ground {
+        position: absolute;
+        inset: 0;
+        background: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="59.96" data-width="1920" data-height="1080">
+      <div id="ground"></div>
+
+      <!-- Scenes, back to back. Each one starts and ends on the same picture, so a cut between them does not show. -->
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="7.52" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="watches" data-composition-id="watches" data-composition-src="compositions/watches.html" data-start="7.52" data-duration="3.88" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="time" data-composition-id="time" data-composition-src="compositions/time.html" data-start="11.4" data-duration="5.28" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="status" data-composition-id="status" data-composition-src="compositions/status.html" data-start="16.68" data-duration="4.76" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="tide" data-composition-id="tide" data-composition-src="compositions/tide.html" data-start="21.44" data-duration="7.72" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="steps" data-composition-id="steps" data-composition-src="compositions/steps.html" data-start="29.16" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="runs" data-composition-id="runs" data-composition-src="compositions/runs.html" data-start="33.96" data-duration="7.68" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="notifications" data-composition-id="notifications" data-composition-src="compositions/notifications.html" data-start="41.64" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="grid" data-composition-id="grid" data-composition-src="compositions/grid.html" data-start="46.44" data-duration="3.97" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="promise" data-composition-id="promise" data-composition-src="compositions/promise.html" data-start="50.41" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="55.21" data-duration="4.75" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="59.96" data-track-index="2" data-volume="0.691831" data-fade-out="2.5"></audio>
+
+      <!-- A whoosh on each swipe, a tap on each thing pressed. -->
+      <audio id="intro-out" class="clip" src="assets/audio/whoosh.mp3" data-start="5.74" data-duration="1.28" data-track-index="3" data-volume="0.5"></audio>
+      <audio id="swipe-2" class="clip" src="assets/audio/whoosh.mp3" data-start="9.58" data-duration="1.28" data-track-index="3" data-volume="0.5"></audio>
+      <audio id="tap-world" class="clip" src="assets/audio/tap.mp3" data-start="13.48" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="swipe-3" class="clip" src="assets/audio/whoosh.mp3" data-start="20.58" data-duration="1.28" data-track-index="3" data-volume="0.5"></audio>
+      <audio id="swipe-4" class="clip" src="assets/audio/whoosh.mp3" data-start="23.5" data-duration="1.28" data-track-index="3" data-volume="0.4"></audio>
+      <audio id="tap-month" class="clip" src="assets/audio/tap.mp3" data-start="36.04" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="tap-run" class="clip" src="assets/audio/tap.mp3" data-start="37.96" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="tap-app-1" class="clip" src="assets/audio/tap.mp3" data-start="42.95" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="tap-app-2" class="clip" src="assets/audio/tap.mp3" data-start="43.43" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="tap-app-3" class="clip" src="assets/audio/tap.mp3" data-start="43.91" data-duration="0.45" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="leave" class="clip" src="assets/audio/whoosh.mp3" data-start="45.54" data-duration="1.28" data-track-index="3" data-volume="0.5"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

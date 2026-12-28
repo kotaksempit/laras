@@ -1,0 +1,14 @@
+# Made or fetched on this computer: see README.md.
+/assets/audio/
+/assets/fonts/
+/renders/
+/tools/out/
+/tools/shots/
+/.hyperframes/
+/.media/
+/.thumbnails/
+/.waveform-cache/
+/node_modules/
+# Written by `hyperframes init` for coding agents.
+/AGENTS.md
+/CLAUDE.md
