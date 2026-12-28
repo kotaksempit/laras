@@ -32,9 +32,12 @@ fun WelcomeScreen() {
         Box(Modifier.weight(1f).fillMaxWidth().padding(top = 12.dp), contentAlignment = Alignment.BottomStart) {
             Column(Modifier.fillMaxWidth().scrollsWithFade()) {
                 BigName("Laras")
-                Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(8.dp))
+                Text("/la.ras/  malay, from javanese", color = Ink.Muted, fontSize = 13.sp, lineHeight = 1.5.em)
+                Text("harmony; things in tune with each other", color = Ink.Strong, fontSize = 15.sp, lineHeight = 1.5.em)
+                Spacer(Modifier.height(18.dp))
                 Text(
-                    "a quiet companion for your g-shock.\ntime, alarms, steps and runs, in one place.\nno account, and your data stays on this phone.",
+                    "a quiet companion for your g-shock.\ntime, alarms, steps and runs, in one place.\nno account, and your data stays on your phone.",
                     color = Ink.Secondary, fontSize = 15.sp, lineHeight = 1.5.em, // three lines on a narrow phone too
                 )
                 Spacer(Modifier.height(22.dp))

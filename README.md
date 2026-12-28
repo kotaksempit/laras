@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/readme/hero.webp" width="100%" alt="Laras. Your G-Shock. No account. Time, alarms, runs, steps, tides and notifications for your Casio watches, kept on your own phone. For Android 13 and later, shown on two phones with the main page of a GBX-100 and of an MTG-B4000">
+  <img src=".github/readme/hero.webp" width="100%" alt="Laras, /la.ras/, Malay, from Javanese: harmony; things in tune with each other. A quiet companion for your G-Shock. Time, alarms, steps and runs, in one place. No account, and your data stays on your phone. For Android 13 and later, shown on two phones with the main page of a GBX-100 and of an MTG-B4000">
 </p>
 
 <p align="center">
