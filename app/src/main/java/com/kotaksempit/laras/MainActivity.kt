@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -14,6 +15,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.kotaksempit.laras.ui.AlarmScreen
 import com.kotaksempit.laras.ui.CityPicker
 import com.kotaksempit.laras.ui.DebugScreen
@@ -31,6 +35,7 @@ import com.kotaksempit.laras.ui.StepsScreen
 import com.kotaksempit.laras.ui.TideScreen
 import com.kotaksempit.laras.ui.TimeScreen
 import com.kotaksempit.laras.ui.TimerScreen
+import com.kotaksempit.laras.ui.UpdateSheet
 import com.kotaksempit.laras.ui.alarmMenuLabel
 
 enum class Screen { Home, Time, Alarm, Timer, Tide, Steps, Runs, Status, CityPicker, Settings, Debug, AddWatch }
@@ -92,15 +97,22 @@ private fun App(app: AppState) {
         MenuItem("settings") { screen = Screen.Settings },
     )
     when (screen) {
-        Screen.Home -> HomeScreen(
-            app, state, ::menu,
-            onSelect = { Watch.act { Watch.select(it) } },
-            onAdd = {
-                Watch.seenPairingNews()
-                screen = Screen.AddWatch
-            },
-            onDebug = { screen = Screen.Debug },
-        )
+        Screen.Home -> {
+            HomeScreen(
+                app, state, ::menu,
+                onSelect = { Watch.act { Watch.select(it) } },
+                onAdd = {
+                    Watch.seenPairingNews()
+                    screen = Screen.AddWatch
+                },
+                onDebug = { screen = Screen.Debug },
+            )
+            Watch.updates?.let { updates ->
+                val lifecycle = LocalLifecycleOwner.current.lifecycle
+                LaunchedEffect(lifecycle) { lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) { updates.atHome() } }
+                UpdateSheet(updates)
+            }
+        }
         Screen.Time -> TimeScreen(state, onPickCity = { screen = Screen.CityPicker }, onBack = home)
         Screen.Alarm -> AlarmScreen(state, home)
         Screen.Timer -> if (state.model.timerSlots > 1) TimerScreen(state, home) else PlainTimerScreen(state, home)

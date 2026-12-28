@@ -60,7 +60,7 @@ More watches are planned. These two were tried for real, as GBX-100NS-1 and MTG-
 
 - **No account and no server.** Steps, runs and paths are stored in the app, until you delete them.
 - **Health Connect if you want it.** One switch sends steps and runs there, for Samsung Health and others to read.
-- **Online for one thing only:** watch pictures from casio.com, when you look for one.
+- **Online for two things only:** watch pictures from casio.com, when you look for one, and once a day a look on GitHub for a newer version of the app.
 - **Notifications are only passed on** to the watch. The app does not store or log what they say.
 
 ## Build it

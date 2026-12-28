@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -22,6 +23,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.kotaksempit.laras.BuildConfig
 import com.kotaksempit.laras.R
+import com.kotaksempit.laras.Watch
 import java.time.Instant
 import java.time.ZoneId
 
@@ -47,6 +49,11 @@ fun AboutScreen(watches: List<String>, onBack: () -> Unit) {
                 Spacer(Modifier.width(16.dp))
                 Text(value, fontSize = 16.sp, color = Ink.Secondary)
             }
+        }
+        Watch.updates?.let { updates ->
+            val state by updates.state.collectAsState()
+            LineRow(onClick = updates::check) { RowLabel("check for updates", updateNote(state)) }
+            UpdateSheet(updates)
         }
         LineRow(onClick = {
             // Android shows by itself that something was copied.

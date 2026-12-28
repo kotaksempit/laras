@@ -56,7 +56,8 @@ import androidx.compose.ui.util.lerp
 import kotlin.math.abs
 import kotlinx.coroutines.launch
 
-private val PANEL = Color(0xFF121214)
+/** Behind what slides up from below. */
+internal val PANEL = Color(0xFF121214)
 private const val NUMBER = 44
 private const val ROW = 56 // sp, as it holds a number
 private const val DIGITS = 6

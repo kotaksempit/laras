@@ -70,6 +70,8 @@ import com.kotaksempit.laras.sync.WatchRunner
 import com.kotaksempit.laras.tide.Ports
 import com.kotaksempit.laras.zone.CityTables
 import com.kotaksempit.laras.zone.nextRefresh
+import com.kotaksempit.laras.update.PhoneUpdates
+import com.kotaksempit.laras.update.Updates
 import java.io.File
 import java.io.IOException
 import java.time.Clock
@@ -166,6 +168,9 @@ object Watch {
     private lateinit var adapter: BluetoothAdapter
     lateinit var pictures: WatchPictures
         private set
+    /** Null in Laras Dev: a release cannot take its place. */
+    var updates: Updates? = null
+        private set
 
     private val runners = ConcurrentHashMap<WatchId, WatchRunner>()
     private val trackers = ConcurrentHashMap<WatchId, RunTracker>()
@@ -198,6 +203,11 @@ object Watch {
         pictureFetches = PictureFetches(CoroutineScope(scope.coroutineContext + Dispatchers.IO), pictures)
         runExporter = RunExporter({ known { it.recordsRuns }.associateWith(::runs) }, HealthConnectRuns(app), PhoneClock) { PacketLog.note(it) }
         positions = SharedPositions(PhonePositions(app))
+        if (!BuildConfig.DEBUG) {
+            val phone = PhoneUpdates(app, { trackers.values.any { it.isFollowing } }, uiVisible::value)
+            updates = Updates(BuildConfig.VERSION_CODE, phone, CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate), System::currentTimeMillis)
+            scope.launch(Dispatchers.IO) { phone.clean() } // the one this was installed from
+        }
         pairing = Pairing(store, AndroidPairing(app), ::end) { id ->
             startLoops()
             runner(id).appeared()

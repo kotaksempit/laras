@@ -14,10 +14,9 @@ on:
           - minor
           - major
       summary:
-        description: "first paragraph of the release notes"
-        required: false
+        description: "first paragraph of the release notes, which the app shows when it offers the update"
+        required: true
         type: string
-        default: ""
 
 permissions:
   contents: read
@@ -35,6 +34,11 @@ jobs:
     steps:
       - name: Require main
         run: test "$GITHUB_REF" = refs/heads/main || { echo "::error::a release is made from main"; exit 1; }
+
+      - name: Require a first paragraph
+        env:
+          SUMMARY: ${{ inputs.summary }}
+        run: test -n "${SUMMARY// /}" || { echo "::error::the app shows the first paragraph of the notes, so it cannot be empty"; exit 1; }
 
       - uses: actions/checkout@v5.0.0
         with:
@@ -93,7 +97,7 @@ jobs:
           SUMMARY: ${{ inputs.summary }}
         run: |
           # GitHub adds its list of changes below.
-          { test -z "$SUMMARY" || printf '%s\n\n' "$SUMMARY"
+          { printf '%s\n\n' "$SUMMARY"
             echo "Install Laras-$VERSION.apk on a phone with Android 13 or later. It updates the release before it and keeps its data."
           } > notes.md
           gh release create "v$VERSION" "Laras-$VERSION.apk" --target "$GITHUB_SHA" --title "Laras v$VERSION" --notes-file notes.md --generate-notes
