@@ -1,0 +1,105 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Urbanist";
+      src: url("assets/fonts/urbanist.ttf");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      color: #f2f2f2;
+      font-family: "Urbanist", sans-serif;
+      overflow: hidden;
+    }
+    .heading {
+      position: absolute;
+      left: 192px;
+      top: 176px;
+      font-size: 84px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+    .heading span {
+      display: inline-block;
+      opacity: 0;
+    }
+    /* Three in a row, two rows, inside the title-safe area: 192 to 1728 across. */
+    .box {
+      position: absolute;
+      width: 493px;
+      height: 250px;
+    }
+    .box .in {
+      width: 100%;
+      height: 100%;
+      padding: 34px 36px;
+      border: 1.5px solid #2c2c31;
+      border-radius: 28px;
+      background: #0e0e10;
+      opacity: 0;
+    }
+    .box b {
+      display: block;
+      font-size: 54px;
+      font-weight: 700;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    .box p {
+      margin-top: 16px;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.22;
+      color: #a0a0a6;
+      text-wrap: balance;
+    }
+    .c1 { left: 192px; }
+    .c2 { left: 713px; }
+    .c3 { left: 1234px; }
+    .r1 { top: 344px; }
+    .r2 { top: 622px; }
+  </style>
+
+  <div id="root" data-composition-id="grid" data-width="1920" data-height="1080">
+    <div id="grid-heading" class="clip heading" data-hold data-start="0.05" data-duration="3.9" data-track-index="0">
+      <span class="w">And</span> <span class="w">the</span> <span class="w">rest</span>
+    </div>
+
+    <div id="grid-alarms" class="clip box c1 r1" data-hold data-start="0.3" data-duration="3.65" data-track-index="1">
+      <div class="in"><b>alarms</b><p>up to four, with snooze</p></div>
+    </div>
+    <div id="grid-timers" class="clip box c2 r1" data-hold data-start="0.3" data-duration="3.65" data-track-index="2">
+      <div class="in"><b>timers</b><p>save sets, send one with a tap</p></div>
+    </div>
+    <div id="grid-hands" class="clip box c3 r1" data-hold data-start="0.3" data-duration="3.65" data-track-index="3">
+      <div class="in"><b>hands</b><p>put a hand right from the phone</p></div>
+    </div>
+    <div id="grid-picture" class="clip box c1 r2" data-hold data-start="0.3" data-duration="3.65" data-track-index="4">
+      <div class="in"><b>your picture</b><p>a photo of your own on the main page</p></div>
+    </div>
+    <div id="grid-finder" class="clip box c2 r2" data-hold data-start="0.3" data-duration="3.65" data-track-index="5">
+      <div class="in"><b>phone finder</b><p>the watch rings your phone, even when muted</p></div>
+    </div>
+    <div id="grid-light" class="clip box c3 r2" data-hold data-start="0.3" data-duration="3.65" data-track-index="6">
+      <div class="in"><b>light &amp; sound</b><p>light time, tilt to light, button sound</p></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      const boxes = ["alarms", "timers", "hands", "picture", "finder", "light"].map((n) => `#grid-${n} .in`);
+
+      tl.fromTo("#grid-heading .w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, stagger: 0.08, ease: "power2.out" }, 0.08);
+      // The boxes take their places one after another, then stay still.
+      tl.fromTo(boxes, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.42, stagger: 0.1, ease: "power3.out" }, 0.34);
+      tl.to([...boxes, "#grid-heading .w"], { opacity: 0, filter: "blur(10px)", duration: 0.22, stagger: 0.015, ease: "power2.in" }, 3.55);
+
+      window.__timelines["grid"] = tl;
+    })();
+  </script>
+</template>

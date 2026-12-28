@@ -1,0 +1,237 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Urbanist";
+      src: url("assets/fonts/urbanist.ttf");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      color: #f2f2f2;
+      font-family: "Urbanist", sans-serif;
+      overflow: hidden;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+    }
+    .backdrop {
+      position: absolute;
+      top: -190px;
+      height: 1500px;
+      opacity: 0.22;
+      filter: blur(6px);
+    }
+    .backdrop.gbx {
+      left: -172px;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.55) 30%, #000 50%);
+    }
+    .phone {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 433px;
+      height: 928px;
+      padding: 9px;
+      border-radius: 46px;
+      background: linear-gradient(135deg, #6b6b70, #2a2a2d 45%, #55555a);
+    }
+    .glass {
+      width: 100%;
+      height: 100%;
+      padding: 5px;
+      border-radius: 37px;
+      background: #000;
+    }
+    .screen {
+      position: relative;
+      width: 405px;
+      height: 900px;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #000;
+    }
+    .pg {
+      position: absolute;
+      inset: 0;
+    }
+    .page {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 405px;
+      height: 900px;
+    }
+    /* Hides a graph of the page until it is drawn. Places are those of the screenshot × 0.375. */
+    .cover {
+      position: absolute;
+      background: #000;
+    }
+    /* The part of the tide page that is swiped: the graph goes out, sun and moon come in. */
+    .pager {
+      position: absolute;
+      left: 0;
+      top: 255px;
+      width: 405px;
+      height: 127px;
+      overflow: hidden;
+      background: #000;
+    }
+    .pager img {
+      position: absolute;
+      left: 0;
+      top: -255px;
+      width: 405px;
+      height: 900px;
+    }
+    .word {
+      position: absolute;
+      left: 192px;
+      top: 290px;
+      font-size: 180px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -3px;
+      white-space: nowrap;
+    }
+    .word span {
+      display: inline-block;
+    }
+    /* The second line of a title. */
+    .also {
+      position: absolute;
+      left: 196px;
+      font-size: 84px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+    .also span {
+      display: inline-block;
+      opacity: 0;
+    }
+    .line {
+      position: absolute;
+      left: 198px;
+      font-size: 46px;
+      font-weight: 500;
+      line-height: 1.25;
+      color: #b4b4ba;
+      white-space: nowrap;
+    }
+    .line span {
+      display: inline-block;
+      opacity: 0;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="tide"
+    data-width="1920"
+    data-height="1080"
+    data-composition-variables='[{"id":"tideWord","type":"string","label":"Title","default":"tide"},{"id":"tideAlso","type":"string","label":"Title, line 2","default":"sun and moon"},{"id":"tideLine1","type":"string","label":"Line 1","default":"3,500+ ports around the world"},{"id":"tideLine2","type":"string","label":"Line 2","default":"Sunrise, sunset and the moon"},{"id":"tideLine3","type":"string","label":"Line 3","default":"The 5 ports nearest to you"},{"id":"tideLine4","type":"string","label":"Line 4","default":"Send one to the watch"}]'
+  >
+    <div id="tide-stage" class="clip layer" data-start="0" data-duration="7.72" data-track-index="0">
+      <img id="tide-watch" class="backdrop gbx" src="assets/watches/gbx-100.webp" alt="" />
+      <div class="shade"></div>
+      <div id="tide-cam" class="phone" data-layout-allow-overflow>
+        <div class="glass">
+          <div class="screen">
+            <div id="tide-pg-home" class="pg"><img class="page" src="assets/screens/home-gbx.webp" alt="" /></div>
+            <div id="tide-pg-tide" class="pg">
+              <img class="page" src="assets/screens/tide-a.webp" alt="" />
+              <div id="tide-cover" class="cover" style="left: 16px; top: 259px; width: 373px; height: 103px"></div>
+            </div>
+            <div id="tide-pg-sun" class="pg"><img class="page" src="assets/screens/tide-b.webp" alt="" /></div>
+            <div id="tide-pager" class="pager">
+              <img id="tide-pager-tide" src="assets/screens/tide-a.webp" alt="" />
+              <img id="tide-pager-sun" src="assets/screens/tide-b.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tide-word" class="clip word" style="top: 250px" data-start="0.19" data-duration="6.98" data-track-index="1">
+      <span class="in" data-var-text="tideWord">tide</span>
+    </div>
+    <div id="tide-also" class="clip also" style="top: 442px" data-start="0.8" data-duration="6.37" data-track-index="2">
+      <span class="in" data-var-text="tideAlso">sun and moon</span>
+    </div>
+    <div id="tide-line1" class="clip line" style="top: 566px" data-start="1" data-duration="3.17" data-track-index="3">
+      <span class="in" data-var-text="tideLine1">3,500+ ports around the world</span>
+    </div>
+    <div id="tide-line2" class="clip line" style="top: 636px" data-start="2.25" data-duration="1.92" data-track-index="4">
+      <span class="in" data-var-text="tideLine2">Sunrise, sunset and the moon</span>
+    </div>
+    <div id="tide-line3" class="clip line" style="top: 566px" data-start="4.35" data-duration="2.82" data-track-index="3">
+      <span class="in" data-var-text="tideLine3">The 5 ports nearest to you</span>
+    </div>
+    <div id="tide-line4" class="clip line" style="top: 636px" data-start="4.85" data-duration="2.32" data-track-index="4">
+      <span class="in" data-var-text="tideLine4">Send one to the watch</span>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      // The phone: whole, pushed in on the top of a page, and pushed in from row [r] of the screenshot down.
+      const FIT = { x: 1203.5, y: 76, scale: 1 };
+      const TOP = { x: 950, y: -20, scale: 2.1 };
+      const low = (r) => ({ x: 950, y: -29.4 - r * 0.7875, scale: 2.1 });
+      const show = [{ opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }];
+      const hide = { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" };
+
+      gsap.set("#tide-cam", { transformOrigin: "0 0", ...FIT });
+      gsap.set("#tide-pg-tide, #tide-pg-sun, #tide-pager", { opacity: 0 });
+      gsap.set("#tide-pager-sun", { x: 405 });
+
+      // The word leaves the menu of the phone and becomes the title, while the phone opens that page.
+      tl.fromTo(
+        "#tide-word .in",
+        { transformOrigin: "0 0", x: 1047, y: 537, scale: 0.164, opacity: 1 },
+        { x: 0, y: 0, scale: 1, duration: 0.62, ease: "power3.inOut" },
+        0.19,
+      );
+      tl.fromTo("#tide-word .in", { filter: "blur(0px)" }, { filter: "blur(7px)", duration: 0.31, ease: "power2.in" }, 0.19);
+      tl.to("#tide-word .in", { filter: "blur(0px)", duration: 0.31, ease: "power2.out" }, 0.5);
+      tl.to("#tide-cam", { ...TOP, duration: 0.66, ease: "power3.inOut" }, 0.19);
+      tl.to("#tide-pg-home", { opacity: 0, duration: 0.2, ease: "none" }, 0.34);
+      tl.to("#tide-pg-tide", { opacity: 1, duration: 0.2, ease: "none" }, 0.34);
+
+      // Today's tide is drawn from midnight to midnight.
+      tl.fromTo("#tide-cover", { transformOrigin: "100% 50%", scaleX: 1 }, { scaleX: 0, duration: 0.9, ease: "power1.inOut" }, 0.75);
+      tl.fromTo("#tide-also .in", ...show, 0.85);
+      tl.fromTo("#tide-line1 .in", ...show, 1.05);
+
+      // One swipe on the graph: sunrise, sunset and the moon of that port.
+      tl.set("#tide-pager", { opacity: 1 }, 2.1);
+      tl.to("#tide-pager-tide", { x: -405, duration: 0.5, ease: "power3.inOut" }, 2.11);
+      tl.to("#tide-pager-sun", { x: 0, duration: 0.5, ease: "power3.inOut" }, 2.11);
+      tl.set("#tide-pg-sun", { opacity: 1 }, 2.62);
+      tl.fromTo("#tide-line2 .in", ...show, 2.3);
+
+      // Down to the five ports nearest to you, each with its `send`.
+      tl.to("#tide-line1 .in, #tide-line2 .in", hide, 3.95);
+      tl.to("#tide-cam", { ...low(1020), duration: 0.62, ease: "power2.inOut" }, 4.03);
+      tl.fromTo("#tide-line3 .in", ...show, 4.4);
+      tl.fromTo("#tide-line4 .in", ...show, 4.9);
+
+      // Back to the main page.
+      tl.to("#tide-word .in, #tide-also .in, #tide-line3 .in, #tide-line4 .in", hide, 6.95);
+      tl.to("#tide-cam", { ...FIT, duration: 0.6, ease: "power3.inOut" }, 7.02);
+      tl.to("#tide-pg-tide, #tide-pg-sun, #tide-pager", { opacity: 0, duration: 0.2, ease: "none" }, 7.2);
+      tl.to("#tide-pg-home", { opacity: 1, duration: 0.2, ease: "none" }, 7.2);
+
+      window.__timelines["tide"] = tl;
+    })();
+  </script>
+</template>

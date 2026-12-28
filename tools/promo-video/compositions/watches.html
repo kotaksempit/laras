@@ -1,0 +1,185 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Urbanist";
+      src: url("assets/fonts/urbanist.ttf");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      color: #f2f2f2;
+      font-family: "Urbanist", sans-serif;
+      overflow: hidden;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+    }
+    .backdrop {
+      position: absolute;
+      top: -190px;
+      height: 1500px;
+      opacity: 0.22;
+      filter: blur(6px);
+    }
+    .backdrop.gbx {
+      left: -172px;
+    }
+    .backdrop.mtg {
+      left: -210px;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.55) 30%, #000 50%);
+    }
+    .phone {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 433px;
+      height: 928px;
+      padding: 9px;
+      border-radius: 46px;
+      background: linear-gradient(135deg, #6b6b70, #2a2a2d 45%, #55555a);
+    }
+    .glass {
+      width: 100%;
+      height: 100%;
+      padding: 5px;
+      border-radius: 37px;
+      background: #000;
+    }
+    .screen {
+      position: relative;
+      width: 405px;
+      height: 900px;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #000;
+    }
+    .pg {
+      position: absolute;
+      inset: 0;
+    }
+    .page {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 405px;
+      height: 900px;
+    }
+    /* Hides a graph of the page until it is drawn. Places are those of the screenshot × 0.375. */
+    .cover {
+      position: absolute;
+      background: #000;
+    }
+    .word {
+      position: absolute;
+      left: 192px;
+      top: 290px;
+      font-size: 180px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -3px;
+      white-space: nowrap;
+    }
+    /* A title of two words, or a long one. */
+    .word.small {
+      top: 336px;
+      font-size: 124px;
+      letter-spacing: -2px;
+    }
+    .big {
+      position: absolute;
+      left: 192px;
+      font-size: 104px;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      white-space: nowrap;
+    }
+    .big span {
+      display: inline-block;
+      opacity: 0;
+    }
+    .word span {
+      display: inline-block;
+    }
+    .line {
+      position: absolute;
+      left: 198px;
+      font-size: 46px;
+      font-weight: 500;
+      line-height: 1.25;
+      color: #b4b4ba;
+      white-space: nowrap;
+    }
+    .line span {
+      display: inline-block;
+      opacity: 0;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="watches"
+    data-width="1920"
+    data-height="1080"
+    data-composition-variables='[{"id":"watchesBig","type":"string","label":"Line","default":"Two series so far"},{"id":"watchesNote","type":"string","label":"Under it","default":"GBX-100 and MTG-B4000"},{"id":"watchesNote2","type":"string","label":"Under it, line 2","default":"with more to come"}]'
+  >
+    <div id="watches-stage" class="clip layer" data-start="0" data-duration="3.88" data-track-index="0">
+      <img id="watches-gbx" class="backdrop gbx" src="assets/watches/gbx-100.webp" alt="" />
+      <img id="watches-mtg" class="backdrop mtg" src="assets/watches/mtg-b4000.webp" alt="" />
+      <div id="watches-shade" class="shade"></div>
+      <div id="watches-cam" class="phone" data-layout-allow-overflow>
+        <div class="glass">
+          <div class="screen">
+            <div id="watches-pg-gbx" class="pg"><img class="page" src="assets/screens/home-gbx.webp" alt="" /></div>
+            <div id="watches-pg-mtg" class="pg"><img class="page" src="assets/screens/home-mtg.webp" alt="" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="watches-big" class="clip big" style="top: 404px" data-start="0.15" data-duration="3.5" data-track-index="1">
+      <span class="in" data-var-text="watchesBig">Two series so far</span>
+    </div>
+    <div id="watches-note" class="clip line" style="top: 540px" data-start="0.85" data-duration="2.8" data-track-index="2">
+      <span class="in" data-var-text="watchesNote">GBX-100 and MTG-B4000</span>
+    </div>
+    <div id="watches-note2" class="clip line" style="top: 598px" data-start="0.95" data-duration="2.7" data-track-index="3">
+      <span class="in" data-var-text="watchesNote2">with more to come</span>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      // The phone: whole, pushed in on the top of a page, and pushed in from row [r] of the screenshot down.
+      const FIT = { x: 1203.5, y: 76, scale: 1 };
+      const TOP = { x: 950, y: -20, scale: 2.1 };
+      const low = (r) => ({ x: 950, y: -29.4 - r * 0.7875, scale: 2.1 });
+
+      gsap.set("#watches-cam", { transformOrigin: "0 0", ...FIT });
+      gsap.set("#watches-pg-mtg", { x: 405 });
+      gsap.set("#watches-mtg", { x: 420, opacity: 0 });
+
+      tl.fromTo("#watches-big .in", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.19);
+      tl.fromTo("#watches-note .in", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.9);
+      tl.fromTo("#watches-note2 .in", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 1.0);
+
+      // One swipe changes the watch, on the phone and behind the words.
+      tl.to("#watches-pg-gbx", { x: -405, duration: 0.55, ease: "power3.inOut" }, 2.11);
+      tl.to("#watches-pg-mtg", { x: 0, duration: 0.55, ease: "power3.inOut" }, 2.11);
+      tl.to("#watches-gbx", { x: -420, opacity: 0, duration: 0.55, ease: "power3.inOut" }, 2.11);
+      tl.to("#watches-mtg", { x: 0, opacity: 0.22, duration: 0.55, ease: "power3.inOut" }, 2.11);
+
+      tl.to("#watches-big .in, #watches-note .in, #watches-note2 .in", { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 3.42);
+
+      window.__timelines["watches"] = tl;
+    })();
+  </script>
+</template>
